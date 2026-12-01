@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Svarsgenomgång</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Betyg inte godkänt</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Betyget godkänt</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Försök</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Tillbaka till provet</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Grattis</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Rätt</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Översikt över provet</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Förklaring</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Håll ut</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Behöver granskas</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Godkänd poäng</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Granskning</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Läs förklaringen nedan och försök igen när du är redo.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Gör om</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Ditt svar är helt korrekt.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Ditt val</value>

@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Anulează</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Alegeți o dată-limită viitoare. Salvarea va redeschide examenul pentru noi încercări.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Alegeți o dată și o oră ulterioare pentru a începe noi încercări.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Termenul limită curent</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Disponibilitate nouă</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Redeschide examenul</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Salvează noua termen limită</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Programă</value>

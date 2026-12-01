@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>평가 센터</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>지정된 직원</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>완료됨</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>복사됨!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>세부 정보</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>초안</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>시험</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>내 설문지</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>설명 없음.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>아직 시험이 없습니다</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>투표 관리</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>공개</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>게시됨</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>등록된 직원</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>역할 기반</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>종료됨</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>제목</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>무효</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>관리 중인 투표가 없습니다.</value>

@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>उत्तर समीक्षा</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>मूल्यांकन उत्तीर्ण नहीं हुआ</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>मूल्यांकन उत्तीर्ण</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>प्रयास</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>परीक्षा पर वापस जाएँ</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>बधाई हो</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>सही</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>परीक्षा का अवलोकन</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>व्याख्या</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>आगे बढ़ते रहें</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>समीक्षा आवश्यक है</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>उत्तीर्णता अंक</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>समीक्षा</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>नीचे दिए गए विवरण की समीक्षा करें और तैयार होने पर फिर से प्रयास करें।</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>फिर से लें</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>आपका उत्तर पूरी तरह सही है।</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>आपका विकल्प</value>

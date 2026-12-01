@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Vurderingscenter</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Tildelte medarbejdere</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Færdig</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Kopieret!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Detaljer</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Udkast</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Prøver</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Mine afstemninger</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Ingen beskrivelse angivet.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Ingen eksaminer endnu</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Pollstyring</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Offentlig</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Udgivet</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registrerede medarbejdere</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Rollebaseret</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Afsluttet</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titel</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Ugyldig</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Du styrer ingen afstemninger.</value>

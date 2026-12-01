@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>การสอบทั้งหมด</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>กำหนดมอบหมาย</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>ผู้เข้าร่วม</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>ผู้รับผิดชอบ</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>สาธารณะ</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>พนักงานที่ลงทะเบียน</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>ตรวจสอบการประเมินทั้งหมดทั่วทั้งองค์กร</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>ตามบทบาท</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>ระบบ</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>แบบสำรวจของระบบ</value>

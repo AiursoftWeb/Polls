@@ -21,6 +21,12 @@
       <data name="Assessment center" xml:space="preserve">
     <value>Centar za procjenu</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Dijeljeni zaposlenici</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Završeno</value>
+  </data>
   <data name="Copy link" xml:space="preserve">
     <value>Kopiraj poveznicu</value>
   </data>
@@ -33,14 +39,38 @@
   <data name="Create, assign and review employee assessments from one place." xml:space="preserve">
     <value>Kreirajte, dodijelite i pregledajte ocjene zaposlenika na jednom mjestu.</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Nacrt</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Ispiti</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Nema opisa.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Još nema ispita</value>
   </data>
   <data name="Open exam" xml:space="preserve">
     <value>Otvori ispit</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>Javno</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Objavljeno</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registrirani zaposlenici</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Na temelju uloga</value>
+  </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Poništeno</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Poništeno</value>
   </data>
   <data name="minutes" xml:space="preserve">
     <value>minuta</value>

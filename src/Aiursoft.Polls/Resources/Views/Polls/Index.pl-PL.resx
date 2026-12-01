@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Centrum oceny</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Przypisani pracownicy</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Ukończono</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Skopiowano!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Szczegóły</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Szkic</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Egzaminy</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Moje ankiety</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Brak opisu.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Brak egzaminów</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Zarządzanie ankietami</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Publiczny</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Opublikowany</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Zarejestrowani pracownicy</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Na podstawie ról</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Zakończony</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Tytuł</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Unieważniony</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Nie zarządzasz żadnymi ankietami.</value>

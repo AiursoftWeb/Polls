@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Vastauksien katselu</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Arviointi ei hyväksytty</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Arviointi hyväksytty</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Yritys</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Takaisin kokeeseen</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Onnittelut</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Oikein</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Tentin yleiskatsaus</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Selitys</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Jatka eteenpäin</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Tarvii tarkistusta</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Hyväksytty tulos</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Tarkastelu</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Tarkista alla oleva selitys ja yritä uudelleen, kun olet valmis.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Kokeile uudelleen</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Vastauksesi on täysin oikein.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Valintasi</value>

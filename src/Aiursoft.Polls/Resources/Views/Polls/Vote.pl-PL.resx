@@ -75,8 +75,14 @@
   <data name="Saving…" xml:space="preserve">
     <value>Zapisywanie…</value>
   </data>
+  <data name="Select all applicable options" xml:space="preserve">
+    <value>Zaznacz wszystkie odpowiednie opcje</value>
+  </data>
   <data name="Select all that apply" xml:space="preserve">
     <value>Wybierz wszystkie pasujące</value>
+  </data>
+  <data name="Select one option" xml:space="preserve">
+    <value>Wybierz jedną opcję</value>
   </data>
   <data name="Select the best option" xml:space="preserve">
     <value>Wybierz najlepszą opcję</value>

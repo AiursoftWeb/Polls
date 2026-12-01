@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Beoordelingscentrum</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Toegewezen medewerkers</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Voltooid</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Gekopieerd!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Details</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Concept</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Examens</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Mijn polls</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Geen beschrijving beschikbaar.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Nog geen examens</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Pollsbeheer</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Openbaar</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Gepubliceerd</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Geregistreerde medewerkers</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Op basis van rollen</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Beëindigd</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titel</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Vergevallen</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Je beheert geen peilingen.</value>

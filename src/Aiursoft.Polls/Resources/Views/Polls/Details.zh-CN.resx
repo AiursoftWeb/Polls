@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>高级评分与随机排序</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>允许</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>匿名</value>
   </data>
@@ -62,6 +65,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>您确定要终止此投票吗？</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>已分配的员工和角色</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>尝试</value>
@@ -129,6 +135,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>删除考试</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>草稿考试</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>时长</value>
   </data>
@@ -153,6 +162,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>员工可以在截止日期前开始新的限时尝试。</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>考试已完成</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>考试进行中</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>考试概览</value>
   </data>
@@ -161,6 +176,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>考试设置</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>考试已终止</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>考试已作废</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>导出待处理用户</value>
@@ -207,6 +228,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>上移</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>多选题</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>目前无法开始新的尝试。</value>
   </data>
@@ -222,8 +246,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>暂无问题</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>不允许</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>尚未通过</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>通知尚未完成考试的员工。</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开启</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>向已分配的员工开放此考试。</value>
@@ -242,6 +278,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>参与</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>已通过</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>及格分数</value>
@@ -264,6 +303,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>投票信息</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>公开</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>发布</value>
   </data>
@@ -275,6 +317,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>问题</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>已注册员工</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>提醒</value>
@@ -300,6 +345,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>检查设置</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>指定角色</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>发送提醒</value>
   </data>
@@ -309,6 +357,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>随机打乱题目</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>单选题</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>开始考试</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
   </data>
@@ -317,6 +371,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>停止新的尝试，同时保留考试及其结果。</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>再次参加</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>终止</value>

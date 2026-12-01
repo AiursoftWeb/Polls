@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Wählen Sie ein zukünftiges Datum und eine Uhrzeit. Beim Speichern wird die Prüfung für neue Versuche wieder geöffnet.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Wählen Sie ein späteres Datum und eine spätere Uhrzeit für den Beginn neuer Versuche.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Aktuelle Frist</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Neue Verfügbarkeit</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Prüfung wieder öffnen</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Neue Frist speichern</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Zeitplan</value>

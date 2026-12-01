@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>Anställda</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Misslyckad</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Högsta poäng</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>IP-adress</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>Pågår</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>Inga inlämningar hittades.</value>

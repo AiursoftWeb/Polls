@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Centru de evaluare</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Angajați desemnați</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Completat</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Copiat!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Detalii</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Ciornă</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Examen</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Sondajele mele</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Nicio descriere furnizată.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Nicio examen încă</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Gestionarea sondajelor</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Public</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicat</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Angajați înregistrați</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Bazat pe rol</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Încheiat</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titlu</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Anulat</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Nu gestionați niciun sondaj.</value>

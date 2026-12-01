@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Tất cả các bài kiểm tra</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Đã gán</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Đối tượng</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Chủ sở hữu</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Công khai</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Nhân viên đã đăng ký</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Xem lại tất cả các bài đánh giá trong toàn tổ chức.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Dựa trên vai trò</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Hệ thống</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>Khảo sát của hệ thống</value>

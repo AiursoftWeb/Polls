@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>Gelişmiş puanlama ve rastgeleleştirme</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>İzin verilen</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Anonim</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>Bu anketi sonlandırmak istediğinizden emin misiniz?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>Atanan çalışanlar ve roller</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>Deneme</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>Sınavı sil</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>Taslak sınav</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>Süre</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>Çalışanlar, süre dolana kadar yeni zamanlı bir denemeye başlayabilir.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>Sınav tamamlandı</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>Sınav açık</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Sınav özeti</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>Sınav ayarları</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>Sınav sonlandırıldı</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>Sınav geçersiz kılındı</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>Bekleyen Kullanıcıları Dışa Aktar</value>
@@ -213,6 +234,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>Yukarı Taşı</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>Çoklu seçim</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>Yeni denemeler şu anda mevcut değil.</value>
   </data>
@@ -228,8 +252,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>Henüz soru yok</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>İzin verilmez</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>Henüz geçilmedi</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>Sınavı tamamlamamış çalışanları bilgilendirin.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Açık</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>Bu sınavı atanmış çalışanlar için açın.</value>
@@ -248,6 +284,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>Katılım</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Başarılı</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Geçme puanı</value>
@@ -270,6 +309,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>Anket Bilgileri</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Herkese Açık</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>Yayınla</value>
   </data>
@@ -281,6 +323,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>Sorular</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Kayıtlı çalışanlar</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>Hatırlat</value>
@@ -306,6 +351,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>Ayarları gözden geçir</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>Seçili roller</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>Hatırlatma Gönder</value>
   </data>
@@ -315,6 +363,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>Soruları karıştır</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>Tekli seçim</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>Sınavı Başlat</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Durum</value>
   </data>
@@ -323,6 +377,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>Sınavı ve sonuçlarını koruyarak yeni denemeleri durdurun.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>Tekrar Al</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>Sonlandır</value>

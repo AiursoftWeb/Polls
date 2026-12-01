@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Все экзамены</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Назначенные</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Аудитория</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Владелец</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Публичный</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Зарегистрированные сотрудники</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Просматривайте все оценки по всей организации.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>На основе ролей</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Статус</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Система</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>Системные опросы</value>

@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>揀選一個未來嘅期限。儲存後會重新開放考試俾新嘅試行。</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>揀選較遲嘅日期同時間嚟開始新嘅嘗試。</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>現行截止日期</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>新開放時間</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>重新開啟考試</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>儲存新期限</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>時間表</value>

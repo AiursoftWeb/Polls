@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>고급 채점 및 무작위화</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>허용됨</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>익명</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>이 설문을 종료하시겠습니까?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>지정된 직원 및 역할</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>시도</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>시험 삭제</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>시험 초안</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>시간</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>마감 기한까지 직원들은 새로운 제한 시간 응시를 시작할 수 있습니다.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>시험 완료</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>시험이 진행 중입니다</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>시험 개요</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>시험 설정</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>시험 종료됨</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>시험 무효화됨</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>대기 중인 사용자 내보내기</value>
@@ -213,6 +234,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>위로 이동</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>다중 선택</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>현재 새 시도는 사용되지 않습니다.</value>
   </data>
@@ -228,8 +252,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>아직 문제가 없습니다</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>허용되지 않음</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>아직 합격하지 않음</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>시험을 완료하지 않은 직원에게 알림을 보냅니다.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>지정된 직원에게 이 시험을 열립니다.</value>
@@ -248,6 +284,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>참가</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>합격</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>합격 점수</value>
@@ -270,6 +309,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>투표 정보</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>공개</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>게시</value>
   </data>
@@ -281,6 +323,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>질문</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>등록된 직원</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>알림 보내기</value>
@@ -306,6 +351,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>설정 검토</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>선택된 역할</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>리마인드 보내기</value>
   </data>
@@ -315,6 +363,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>문제 순서 섞기</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>단일 선택</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>시험 시작</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>
   </data>
@@ -323,6 +377,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>시험과 그 결과를 유지하면서 새로운 시도를 중단합니다.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>다시 응시</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>종료</value>

@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>Evaluare și randomizare avansate</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>Permis</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Anonim</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>Ești sigur că dorești să închei acest sondaj?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>Angajați și roluri atribuite</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>Încercare</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>Șterge examenul</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>Examen în variantă provizorie</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>Durata</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>Angajații pot începe o nouă încercare cu timp limitat până la data limită.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>Examen finalizat</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>Examenul este deschis</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Prezentare generală a examenului</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>Setări examen</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>Exam încheiat</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>Examen anulat</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>Exportare utilizatori în așteptare</value>
@@ -213,6 +234,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>Mutare în sus</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>Alegere multiplă</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>Noile încercări nu sunt disponibile în prezent.</value>
   </data>
@@ -228,8 +252,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>Nicio întrebare încă</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>Nepermis</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>Nu a promovat încă</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>Notificați angajații care nu au finalizat examenul.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Dezactivat</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>Deschide acest examen pentru angajații desemnați.</value>
@@ -248,6 +284,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>Participare</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Promovat</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Punctaj de promovare</value>
@@ -270,6 +309,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>Informații sondaj</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Public</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>Publicare</value>
   </data>
@@ -281,6 +323,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>Întrebări</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Angajați înregistrați</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>Trimite reminder</value>
@@ -306,6 +351,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>Verifică setările</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>Roluri selectate</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>Trimiteți memento</value>
   </data>
@@ -315,6 +363,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>Amestecă întrebările</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>Alegere unică</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>Începe examenul</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Stare</value>
   </data>
@@ -323,6 +377,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>Oprește noile încercări, păstrând examenul și rezultatele acestuia.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>Refăce</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>Termină</value>

@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>所有考试</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>已分配</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>受众</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>所有者</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>公开</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>已注册员工</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>查看组织内的所有评估。</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>基于角色</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>系统</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>系统投票</value>

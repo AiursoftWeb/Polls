@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Перегляд відповідей</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Оцінювання не пройдено</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Оцінювання пройдено</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Спроба</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Назад до іспиту</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Вітаю</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Правильно</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Огляд екзамену</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Пояснення</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Тримайся</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Потребує перевірки</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Мінімальний бал</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Огляд</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Ознайомтеся з поясненням нижче та повторіть спробу, коли будете готові.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Пройти знову</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Ваша відповідь повністю правильна.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Ваш вибір</value>

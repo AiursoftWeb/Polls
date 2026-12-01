@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>Karyawan</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Gagal</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Nilai tertinggi</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>Alamat IP</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>Sedang berlangsung</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>Tidak ada pengajuan yang ditemukan.</value>

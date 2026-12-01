@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>Chấm điểm và trộn ngẫu nhiên nâng cao</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>Được phép</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Ẩn danh</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>Bạn có chắc chắn muốn kết thúc cuộc khảo sát này không?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>Nhân viên và vai trò được chỉ định</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>Lượt thi</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>Xóa bài kiểm tra</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>Bản nháp bài kiểm tra</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>Thời lượng</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>Nhân viên có thể bắt đầu một lượt thi có thời hạn mới cho đến khi hết hạn.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>Bài kiểm tra đã hoàn thành</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>Bài kiểm tra đang mở</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Tổng quan bài thi</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>Cấu hình bài thi</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>Bài kiểm tra đã bị hủy</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>Bài kiểm tra bị hủy</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>Xuất người dùng đang chờ</value>
@@ -213,6 +234,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>Di chuyển lên</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>Lựa chọn nhiều</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>Hiện không có lượt thử mới nào.</value>
   </data>
@@ -228,8 +252,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>Chưa có câu hỏi nào</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>Không được phép</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>Chưa đạt</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>Thông báo cho nhân viên chưa hoàn thành bài thi.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Đang bật</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>Mở bài thi này cho các nhân viên được phân công.</value>
@@ -248,6 +284,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>Sự tham gia</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Đạt</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Điểm đạt</value>
@@ -270,6 +309,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>Thông tin phiếu bầu</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Công khai</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>Công bố</value>
   </data>
@@ -281,6 +323,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>Câu hỏi</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Nhân viên đã đăng ký</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>Nhắc nhở</value>
@@ -306,6 +351,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>Xem lại cài đặt</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>Các vai trò được chọn</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>Gửi lời nhắc</value>
   </data>
@@ -315,6 +363,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>Xáo trộn câu hỏi</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>Chọn một</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>Bắt đầu bài kiểm tra</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
   </data>
@@ -323,6 +377,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>Dừng các lần thi mới nhưng vẫn giữ nguyên kỳ thi và kết quả của nó.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>Làm lại</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>Kết thúc</value>

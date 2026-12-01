@@ -21,6 +21,9 @@
       <data name="Action" xml:space="preserve">
     <value>Akcija</value>
   </data>
+  <data name="Anonymous" xml:space="preserve">
+    <value>Anonimno</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Pokušaj</value>
   </data>
@@ -48,11 +51,17 @@
   <data name="Employees" xml:space="preserve">
     <value>Zaposlenici</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Neuspjelo</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Najviši rezultat</value>
   </data>
   <data name="Highest score and score progression across every completed attempt." xml:space="preserve">
     <value>Najviši rezultat i napredak rezultata kroz svaku završenu pokušaju.</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>U tijeku</value>
   </data>
   <data name="No submissions yet" xml:space="preserve">
     <value>Još nema podnesaka</value>

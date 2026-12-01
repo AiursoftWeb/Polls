@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>Сотрудники</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Неудачно</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Наивысший балл</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>IP-адрес</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>В процессе</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>Нет найденных заявок.</value>

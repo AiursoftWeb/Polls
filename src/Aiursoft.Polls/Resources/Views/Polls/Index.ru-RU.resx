@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Центр оценки</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Назначенные сотрудники</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Завершено</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Скопировано!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Подробнее</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Черновик</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Экзамены</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Мои опросы</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Описание не предоставлено.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Экзаменов пока нет</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Управление опросами</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Публичный</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Опубликован</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Зарегистрированные сотрудники</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>По ролям</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Статус</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Прекращена</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Заголовок</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Аннулирован</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Вы не управляете ни одним опросом.</value>

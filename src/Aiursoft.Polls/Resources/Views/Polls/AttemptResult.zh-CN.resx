@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>答案解析</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>考核未通过</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>考核通过</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>尝试</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>返回考试</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>恭喜</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>正确</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>考试概览</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>解析</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>继续加油</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>需要复查</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>及格分数</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>审阅</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>请查看下方的解析，准备好后再重试。</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>重新作答</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>您的答案完全正确。</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>你的选择</value>

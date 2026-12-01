@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>सभी परीक्षाएँ</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>असाइन किया गया</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>श्रोता</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>मालिक</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>सार्वजनिक</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>पंजीकृत कर्मचारी</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>संस्था के भीतर हर मूल्यांकन की समीक्षा करें।</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>भूमिका आधारित</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>सिस्टम</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>सिस्टम पोल</value>

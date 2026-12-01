@@ -24,14 +24,29 @@
   <data name="Cancel" xml:space="preserve">
     <value>Odustani</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Odaberite budući rok. Spremanjem će se ispit ponovno otvoriti za nove pokušaje.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Odaberite kasniji datum i vrijeme za pokretanje novih pokušaja.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Trenutni rok</value>
+  </data>
+  <data name="Extend deadline" xml:space="preserve">
+    <value>Produlži rok</value>
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Nova dostupnost</value>
   </data>
   <data name="New deadline" xml:space="preserve">
     <value>Novi rok</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Ponovno otvori ispit</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Spremi novi rok</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Raspored</value>

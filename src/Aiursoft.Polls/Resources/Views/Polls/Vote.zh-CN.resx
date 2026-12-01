@@ -75,8 +75,14 @@
   <data name="Saving…" xml:space="preserve">
     <value>保存中…</value>
   </data>
+  <data name="Select all applicable options" xml:space="preserve">
+    <value>选择所有适用选项</value>
+  </data>
   <data name="Select all that apply" xml:space="preserve">
     <value>请选择所有适用的选项</value>
+  </data>
+  <data name="Select one option" xml:space="preserve">
+    <value>选择一个选项</value>
   </data>
   <data name="Select the best option" xml:space="preserve">
     <value>选择最佳选项</value>

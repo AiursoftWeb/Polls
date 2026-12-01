@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Trung tâm đánh giá</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Nhân viên được chỉ định</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Hoàn thành</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Đã sao chép!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Chi tiết</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Bản nháp</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Bài thi</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Khảo sát của tôi</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Không có mô tả nào được cung cấp.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Chưa có bài kiểm tra nào</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Quản lý khảo sát</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Công khai</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Đã phát hành</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Nhân viên đã đăng ký</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Dựa trên vai trò</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Đã kết thúc</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Tiêu đề</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Vô hiệu</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Bạn không quản lý bất kỳ cuộc khảo sát nào.</value>

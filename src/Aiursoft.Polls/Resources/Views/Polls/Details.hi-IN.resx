@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>उन्नत स्कोरिंग और यादृच्छिकीकरण</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>अनुमत</value>
+  </data>
   <data name="Anonymous:" xml:space="preserve">
     <value>गोपनीय:</value>
   </data>
@@ -62,6 +65,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>क्या आप निश्चित हैं कि आप इस सर्वेक्षण को समाप्त करना चाहते हैं?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>निर्धारित कर्मचारी और भूमिकाएँ</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>प्रयास</value>
@@ -123,6 +129,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>परीक्षा हटाएं</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>परीक्षा का प्रारूप</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>अवधि</value>
   </data>
@@ -144,6 +153,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>कर्मचारी समय सीमा तक एक नई समयबद्ध प्रयास शुरू कर सकते हैं।</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>परीक्षा पूर्ण</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>परीक्षा खुली है</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>परीक्षा अवलोकन</value>
   </data>
@@ -152,6 +167,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>परीक्षा सेटअप</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>परीक्षा समाप्त</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>परीक्षा निष्प्रभाव</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>पेंडिंग उपयोगकर्ताओं को निर्यात करें</value>
@@ -201,6 +222,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>ऊपर ले जाएं</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>बहुविकल्पीय</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>नई प्रयास वर्तमान में उपलब्ध नहीं हैं।</value>
   </data>
@@ -216,8 +240,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>अभी तक कोई प्रश्न नहीं हैं</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>अनुमत नहीं</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>अभी तक पास नहीं हुआ</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>जिन कर्मचारियों ने परीक्षा पूरी नहीं की है, उन्हें सूचित करें।</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>बंद</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>चालू</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>सौंपे गए कर्मचारियों के लिए यह परीक्षा खोलें।</value>
@@ -237,6 +273,9 @@
   <data name="Participation" xml:space="preserve">
     <value>भाग लेना</value>
   </data>
+  <data name="Passed" xml:space="preserve">
+    <value>उत्तीर्ण</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>पासिंग स्कोर</value>
   </data>
@@ -255,6 +294,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>पोल जानकारी</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>सार्वजनिक</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>प्रकाशित करें</value>
   </data>
@@ -263,6 +305,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>प्रश्न</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>पंजीकृत कर्मचारी</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>सूचना भेजें</value>
@@ -285,6 +330,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>सेटिंग्स की समीक्षा करें</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>चयनित भूमिकाएँ</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>अनुस्मारक भेजें</value>
   </data>
@@ -294,11 +342,23 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>प्रश्नों को बदलें</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>एकल विकल्प</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>परीक्षा शुरू करें</value>
+  </data>
   <data name="Status:" xml:space="preserve">
     <value>स्थिति:</value>
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>नई प्रयासों को रोकें, जबकि परीक्षा और उसके परिणाम बनाए रखें।</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>प्रणाली</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>फिर से लें</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>समाप्त करें</value>

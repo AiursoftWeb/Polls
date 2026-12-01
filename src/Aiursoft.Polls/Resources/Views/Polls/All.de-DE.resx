@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Alle Prüfungen</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Zugewiesen</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Zielgruppe</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Inhaber</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Öffentlich</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registrierte Mitarbeiter</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Überprüfen Sie jede Bewertung im gesamten Unternehmen.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Rollenbasiert</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>System-Umfragen</value>

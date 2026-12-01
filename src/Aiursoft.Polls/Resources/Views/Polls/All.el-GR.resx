@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Όλα τα εξετάσεις</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Ανατεθειμένο</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Κοινό</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Ιδιοκτήτης</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Δημόσιο</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Εγγεγραμμένοι υπάλληλοι</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Ελέγξτε κάθε αξιολόγηση σε ολόκληρο τον οργανισμό.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Βασισμένο σε ρόλους</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Σύστημα</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>Δημοσκοπήσεις Συστήματος</value>

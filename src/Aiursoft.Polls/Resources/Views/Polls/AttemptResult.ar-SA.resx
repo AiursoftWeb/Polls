@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>مراجعة الإجابات</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>لم يُنجح في التقييم</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>تم اجتياز التقييم</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>محاولة</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>العودة إلى الامتحان</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>تهانينا</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>صحيح</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>نظرة عامة على الامتحان</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>الشرح</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>واصل المحاولة</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>يتطلب مراجعة</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>الدرجة الممررة</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>مراجعة</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>راجع الشرح أدناه وحاول مرة أخرى عندما تكون مستعدًا.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>إعادة المحاولة</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>إجابتك صحيحة تمامًا.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>اختيارك</value>

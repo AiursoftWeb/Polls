@@ -75,8 +75,14 @@
   <data name="Saving…" xml:space="preserve">
     <value>Gemmer…</value>
   </data>
+  <data name="Select all applicable options" xml:space="preserve">
+    <value>Vælg alle relevante muligheder</value>
+  </data>
   <data name="Select all that apply" xml:space="preserve">
     <value>Vælg alle, der gælder</value>
+  </data>
+  <data name="Select one option" xml:space="preserve">
+    <value>Vælg ét svar</value>
   </data>
   <data name="Select the best option" xml:space="preserve">
     <value>Vælg det bedste svar</value>

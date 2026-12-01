@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Επισκόπηση απαντήσεων</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Η αξιολόγηση δεν εγκρίθηκε</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Πέρασε η αξιολόγηση</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Προσπάθεια</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Επιστροφή στο εξεταστικό</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Συγχαρητήρια</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Σωστό</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Σύνοψη εξέτασης</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Επεξήγηση</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Συνέχισε</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Απαιτείται επανεξέταση</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Βαθμολογία επιτυχίας</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Επαναληπτικός έλεγχος</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Συνοψίστε την εξήγηση παρακάτω και ξαναδοκιμάστε όταν είστε έτοιμοι.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Ξαναδώστε</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Η απάντησή σας είναι εντελώς σωστή.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Η επιλογή σας</value>

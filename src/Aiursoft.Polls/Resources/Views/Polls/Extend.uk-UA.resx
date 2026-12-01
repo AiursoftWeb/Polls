@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Скасувати</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Оберіть майбутню дату завершення. Збереження знову відкриє іспит для нових спроб.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Оберіть пізнішу дату та час для початку нових спроб.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Поточний термін</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Нова доступність</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Поновити іспит</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Зберегти новий дедлайн</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Планування</value>

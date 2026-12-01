@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>Advanced scoring and randomisation</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>Allowed</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Anonymous</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>Are you sure you want to terminate this poll?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>Assigned employees and roles</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>Attempt</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>Delete exam</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>Draft exam</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>Duration</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>Employees can start a new timed attempt until the deadline.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>Exam completed</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>Exam is open</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Exam overview</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>Exam setup</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>Exam terminated</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>Exam voided</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>Export Pending Users</value>
@@ -210,6 +231,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>Move Up</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>Multiple choice</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>New attempts are not currently available.</value>
   </data>
@@ -225,8 +249,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>No questions yet</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>Not allowed</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>Not passed yet</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>Notify employees who have not completed the exam.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>Open this exam for assigned employees.</value>
@@ -245,6 +281,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>Participation</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Passed</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Passing mark</value>
@@ -267,6 +306,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>Poll Info</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Public</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>Publish</value>
   </data>
@@ -278,6 +320,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>Questions</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registered employees</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>Remind</value>
@@ -303,6 +348,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>Review settings</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>Selected roles</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>Send reminder</value>
   </data>
@@ -312,6 +360,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>Shuffle questions</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>Single choice</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>Start exam</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -320,6 +374,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>Stop new attempts while keeping the exam and its results.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>Take again</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>End</value>

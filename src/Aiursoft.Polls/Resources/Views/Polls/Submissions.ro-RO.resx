@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>Angajați</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Punctaj maxim</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>Adresă IP</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>În curs</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>Nu s-au găsit nicio prezentare.</value>

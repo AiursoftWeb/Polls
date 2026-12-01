@@ -27,6 +27,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Svi ispiti</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Dodijeljeno</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Publika</value>
   </data>
@@ -54,11 +57,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Vlasnik</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Javna</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Prijavljeni zaposlenici</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Pregledajte svaku procjenu u cijeloj organizaciji.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Na temelju uloge</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sustav</value>
   </data>
   <data name="exams" xml:space="preserve">
     <value>ispita</value>

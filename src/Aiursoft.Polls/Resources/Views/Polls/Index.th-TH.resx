@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>ศูนย์ประเมินผล</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>พนักงานที่ถูกกำหนด</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>เสร็จสิ้น</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>คัดลอกแล้ว!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>รายละเอียด</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>ร่าง</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>การสอบ</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>แบบสำรวจของฉัน</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>ไม่มีคำอธิบาย</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>ยังไม่มีข้อสอบ</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>การจัดการโพลล์</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>สาธารณะ</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>เผยแพร่แล้ว</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>พนักงานที่ลงทะเบียนแล้ว</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>ตามบทบาท</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>สิ้นสุดแล้ว</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>หัวข้อ</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>ยกเลิก</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>คุณไม่จัดการโพลใดๆ</value>

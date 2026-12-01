@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Bedömningscentrum</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Tilldelade anställda</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Slutförd</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Kopierad!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Detaljer</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Utkast</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Examina</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Mina omröstningar</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Ingen beskrivning tillhandahållen.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Inga prov än</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Hantering av omröstningar</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Offentlig</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicerad</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registrerade anställda</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Rollbaserad</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Avslutad</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Rubrik</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Omgjord</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Du hanterar inga omröstningar.</value>

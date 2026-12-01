@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>مركز التقييم</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>الموظفون المعينون</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>مكتمل</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>تم النسخ!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>التفاصيل</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>مسودة</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>الاختبارات</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>استطلاعاتي</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>لم يتم تقديم وصف.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>لا توجد اختبارات بعد</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>إدارة الاستطلاعات</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>منشور</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>الموظفون المسجلون</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>مبني على الأدوار</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>الحالة</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>منتهٍ</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>العنوان</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>باطل</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>لا تدير أي استطلاعات.</value>

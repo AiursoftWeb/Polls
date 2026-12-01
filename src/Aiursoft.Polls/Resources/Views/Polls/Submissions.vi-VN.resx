@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>Nhân viên</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Không đạt</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>Điểm cao nhất</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>Địa chỉ IP</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>Đang xử lý</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>Không tìm thấy bản nộp nào.</value>

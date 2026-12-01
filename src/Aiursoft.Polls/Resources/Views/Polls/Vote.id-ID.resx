@@ -75,8 +75,14 @@
   <data name="Saving…" xml:space="preserve">
     <value>Menyimpan…</value>
   </data>
+  <data name="Select all applicable options" xml:space="preserve">
+    <value>Pilih semua opsi yang berlaku</value>
+  </data>
   <data name="Select all that apply" xml:space="preserve">
     <value>Pilih semua yang berlaku</value>
+  </data>
+  <data name="Select one option" xml:space="preserve">
+    <value>Pilih satu opsi</value>
   </data>
   <data name="Select the best option" xml:space="preserve">
     <value>Pilih opsi terbaik</value>

@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Xem lại câu trả lời</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Không đạt đánh giá</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Đánh giá đạt</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Lượt thi</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Quay lại bài thi</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Chúc mừng</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Chính xác</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Tổng quan bài thi</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Giải thích</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Cố lên</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Cần xem lại</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Điểm đạt</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Xem lại</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Xem phần giải thích bên dưới và thử lại khi bạn đã sẵn sàng.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Làm lại</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Câu trả lời của bạn hoàn toàn chính xác.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Lựa chọn của bạn</value>

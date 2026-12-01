@@ -39,6 +39,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>Napredno bodovanje i randomizacija</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>Dozvoljeno</value>
+  </data>
   <data name="Answer explanation" xml:space="preserve">
     <value>Objašnjenje odgovora</value>
   </data>
@@ -50,6 +53,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>Jeste li sigurni da želite prekinuti ovaj upit?</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>Dodijeljeni zaposlenici i uloge</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>Pokušaj</value>
@@ -93,6 +99,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>Obriši ispit</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>Nacrt ispita</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>Trajanje</value>
   </data>
@@ -111,6 +120,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>Zaposlenici mogu započeti novi vremenski ograničeni pokušaj do isteka roka.</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>Pisam završen</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>Ispit je otvoren</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Pregled ispita</value>
   </data>
@@ -119,6 +134,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>Postavke ispita</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>Ispit prekinut</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>Poništen ispit</value>
   </data>
   <data name="Export pending employees" xml:space="preserve">
     <value>Izvozite zaposlene u čekanju</value>
@@ -153,6 +174,9 @@
   <data name="Move up" xml:space="preserve">
     <value>Pomakni gore</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>Višestruki izbor</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>Novi pokušaji trenutačno nisu dostupni.</value>
   </data>
@@ -162,8 +186,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>Još nema pitanja</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>Nije dopušteno</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>Još nije položeno</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>Obavijestite zaposlenike koji nisu završili ispit.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>Otvorite ovaj ispit za dodijeljene zaposlenike.</value>
@@ -177,17 +213,26 @@
   <data name="Participation" xml:space="preserve">
     <value>Sudjelovanje</value>
   </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Položeno</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Minimalni broj bodova</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Na čekanju</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Javno</value>
+  </data>
   <data name="Publish exam" xml:space="preserve">
     <value>Objavi ispit</value>
   </data>
   <data name="Questions" xml:space="preserve">
     <value>Pitanja</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Prijavljeni zaposlenici</value>
   </data>
   <data name="Reopen exam" xml:space="preserve">
     <value>Ponovno otvori ispit</value>
@@ -204,6 +249,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>Pregled postavki</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>Odabrane uloge</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>Pošalji podsjetnik</value>
   </data>
@@ -213,8 +261,20 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>Pomiješaj pitanja</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>Jednostavni izbor</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>Započni ispit</value>
+  </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>Zaustavite nove pokušaje, a pritom zadržite ispit i njegove rezultate.</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sustav</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>Ponovno polazi</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>Prekini</value>

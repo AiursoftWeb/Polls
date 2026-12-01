@@ -57,6 +57,9 @@
   <data name="Employees" xml:space="preserve">
     <value>従業員</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>不合格</value>
+  </data>
   <data name="Highest score" xml:space="preserve">
     <value>最高得点</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="IP Address" xml:space="preserve">
     <value>IP アドレス</value>
+  </data>
+  <data name="In progress" xml:space="preserve">
+    <value>進行中</value>
   </data>
   <data name="No submissions found." xml:space="preserve">
     <value>提出物が見つかりません。</value>

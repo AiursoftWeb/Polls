@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>İptal</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Gelecekte bir son tarih seçin. Kaydetme işlemi sınavı yeni denemeler için yeniden açacaktır.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Yeni denemeler için başlamak üzere daha sonraki bir tarih ve saat seçin.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Geçerli son tarih</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Yeni kullanılabilirlik</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Sınavı yeniden aç</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Yeni son tarihi kaydet</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Zamanlama</value>

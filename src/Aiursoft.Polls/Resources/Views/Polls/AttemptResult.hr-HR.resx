@@ -21,17 +21,38 @@
       <data name="Answer review" xml:space="preserve">
     <value>Pregled odgovora</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Procjena nije položena</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Procjena uspješno položena</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Pokušaj</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Natrag na ispit</value>
   </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Čestitamo</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Točno</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Pregled ispita</value>
   </data>
+  <data name="Exam result" xml:space="preserve">
+    <value>Rezultat ispita</value>
+  </data>
   <data name="Explanation" xml:space="preserve">
     <value>Objašnjenje</value>
+  </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Nastavi tako</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Potrebna provjera</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Minimalni prolazni rezultat</value>
@@ -39,8 +60,14 @@
   <data name="Review" xml:space="preserve">
     <value>Pregled</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Pregledajte objašnjenje ispod i pokušajte ponovno kada budete spremni.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Ponovno polazi</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Vaš odgovor je potpuno točan.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Vaš izbor</value>

@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>Alle eksaminer</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Tildelt</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>Målgruppe</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>Ejer</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Offentlig</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Registrerede medarbejdere</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>Gennemgå alle vurderinger i hele organisationen.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Rollebaseret</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>Systemafstemninger</value>

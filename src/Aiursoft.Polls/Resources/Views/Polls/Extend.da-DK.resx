@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Annuller</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Vælg en fremtidig frist. Ved gemning genåbnes eksamen for nye forsøg.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Vælg et senere dato og tidspunkt for at starte nye forsøg.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Aktuelle frist</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Ny tilgængelighed</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Genåbn eksamen</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Gem ny deadline</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Planlægning</value>

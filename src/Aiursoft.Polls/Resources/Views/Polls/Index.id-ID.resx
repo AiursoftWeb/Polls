@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Pusat Penilaian</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Karyawan yang ditugaskan</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Terkopi!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Rincian</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draf</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Ujian</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Poll Saya</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Tidak ada deskripsi yang disediakan.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Belum ada ujian</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Manajemen Polls</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Publik</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Diterbitkan</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Karyawan terdaftar</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Berdasarkan peran</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Diakhiri</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Judul</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Kosong</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Anda tidak mengelola jajak pendapat apa pun.</value>

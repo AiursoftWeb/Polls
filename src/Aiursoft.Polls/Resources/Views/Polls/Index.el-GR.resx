@@ -27,6 +27,12 @@
   <data name="Assessment center" xml:space="preserve">
     <value>Κέντρο Αξιολόγησης</value>
   </data>
+  <data name="Assigned employees" xml:space="preserve">
+    <value>Ορισμένοι υπάλληλοι</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Ολοκληρώθηκε</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Αντιγράφηκε!</value>
   </data>
@@ -51,6 +57,9 @@
   <data name="Details" xml:space="preserve">
     <value>Λεπτομέρειες</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Σχέδιο</value>
+  </data>
   <data name="Exams" xml:space="preserve">
     <value>Εξετάσεις</value>
   </data>
@@ -59,6 +68,9 @@
   </data>
   <data name="My Polls" xml:space="preserve">
     <value>Οι Έρευνές μου</value>
+  </data>
+  <data name="No description provided." xml:space="preserve">
+    <value>Δεν παρέχεται περιγραφή.</value>
   </data>
   <data name="No exams yet" xml:space="preserve">
     <value>Δεν υπάρχουν εξετάσεις ακόμα</value>
@@ -72,11 +84,29 @@
   <data name="Polls Management" xml:space="preserve">
     <value>Διαχείριση Ερωτηματολογίων</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>Δημόσιο</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Δημοσιευμένο</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>Εγγεγραμμένοι υπάλληλοι</value>
+  </data>
+  <data name="Role based" xml:space="preserve">
+    <value>Βασισμένο σε ρόλους</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Ληξιαρχημένο</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Τίτλος</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Μηδενικό</value>
   </data>
   <data name="You don&apos;t manage any polls." xml:space="preserve">
     <value>Δεν διαχειρίζεστε κανένα δημοσίευμα.</value>

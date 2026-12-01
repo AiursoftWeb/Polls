@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Verificarea răspunsurilor</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Evaluare nu a fost reușită</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Evaluare reușită</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Încercare</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Înapoi la examen</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Felicitări</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Corect</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Prezentare generală a examenului</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Explicație</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Continuă să încerci</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Necesită revizuire</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Punctul de trecere</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Recenzare</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Consulta explicația de mai jos și încearcă din nou când ești pregătit.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Refă-ți</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Răspunsul dvs. este complet corect.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Alegerea ta</value>

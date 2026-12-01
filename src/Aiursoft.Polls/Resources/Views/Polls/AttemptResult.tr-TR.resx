@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Yanıt incelemesi</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Değerlendirme geçilmedi</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Değerlendirme başarılı</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Deneme</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Sınav&apos;a dön</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Tebrikler</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Doğru</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Sınav özeti</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Açıklama</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>İnceleme gerektiriyor</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Başarı notu</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>İnceleme</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Açıklamayı inceleyin ve hazır olduğunuzda tekrar deneyin.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Yeniden Dene</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>Cevabınız tamamen doğru.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>Seçiminiz</value>

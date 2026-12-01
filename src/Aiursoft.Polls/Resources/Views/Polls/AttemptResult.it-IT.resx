@@ -21,11 +21,23 @@
       <data name="Answer review" xml:space="preserve">
     <value>Revisione delle risposte</value>
   </data>
+  <data name="Assessment not passed" xml:space="preserve">
+    <value>Valutazione non superata</value>
+  </data>
+  <data name="Assessment passed" xml:space="preserve">
+    <value>Valutazione superata</value>
+  </data>
   <data name="Attempt" xml:space="preserve">
     <value>Tentativo</value>
   </data>
   <data name="Back to exam" xml:space="preserve">
     <value>Torna all&apos;esame</value>
+  </data>
+  <data name="Congratulations" xml:space="preserve">
+    <value>Congratulazioni</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Corretto</value>
   </data>
   <data name="Exam overview" xml:space="preserve">
     <value>Panoramica dell&apos;esame</value>
@@ -36,14 +48,26 @@
   <data name="Explanation" xml:space="preserve">
     <value>Spiegazione</value>
   </data>
+  <data name="Keep going" xml:space="preserve">
+    <value>Continua così</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Da rivedere</value>
+  </data>
   <data name="Passing score" xml:space="preserve">
     <value>Voto di sufficienza</value>
   </data>
   <data name="Review" xml:space="preserve">
     <value>Revisione</value>
   </data>
+  <data name="Review the explanation below and try again when ready." xml:space="preserve">
+    <value>Rivedi la spiegazione qui sotto e riprova quando sei pronto.</value>
+  </data>
   <data name="Take again" xml:space="preserve">
     <value>Ripeti</value>
+  </data>
+  <data name="Your answer is fully correct." xml:space="preserve">
+    <value>La tua risposta è completamente corretta.</value>
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>La tua scelta</value>

@@ -36,6 +36,9 @@
   <data name="All exams" xml:space="preserve">
     <value>جميع الاختبارات</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>مُسنَد</value>
+  </data>
   <data name="Audience" xml:space="preserve">
     <value>الجمهور</value>
   </data>
@@ -81,11 +84,23 @@
   <data name="Owner" xml:space="preserve">
     <value>المالك</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>الموظفون المسجلون</value>
+  </data>
   <data name="Review every assessment across the organization." xml:space="preserve">
     <value>راجع جميع التقييمات في جميع أنحاء المؤسسة.</value>
   </data>
+  <data name="Role based" xml:space="preserve">
+    <value>مستند إلى الدور</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>الحالة</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>النظام</value>
   </data>
   <data name="System Polls" xml:space="preserve">
     <value>استطلاعات النظام</value>

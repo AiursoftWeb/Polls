@@ -42,6 +42,9 @@
   <data name="Advanced scoring and randomization" xml:space="preserve">
     <value>高度な採点とランダム化</value>
   </data>
+  <data name="Allowed" xml:space="preserve">
+    <value>許可</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>匿名</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Are you sure you want to terminate this poll?" xml:space="preserve">
     <value>この投票を終了してもよろしいですか？</value>
+  </data>
+  <data name="Assigned employees and roles" xml:space="preserve">
+    <value>指定された従業員およびロール</value>
   </data>
   <data name="Attempt" xml:space="preserve">
     <value>挑戦</value>
@@ -132,6 +138,9 @@
   <data name="Delete exam" xml:space="preserve">
     <value>試験を削除</value>
   </data>
+  <data name="Draft exam" xml:space="preserve">
+    <value>下書き中の試験</value>
+  </data>
   <data name="Duration" xml:space="preserve">
     <value>時間</value>
   </data>
@@ -156,6 +165,12 @@
   <data name="Employees can start a new timed attempt until the deadline." xml:space="preserve">
     <value>従業員は締切まで新しい時間制限付きの受験を開始できます。</value>
   </data>
+  <data name="Exam completed" xml:space="preserve">
+    <value>試験終了</value>
+  </data>
+  <data name="Exam is open" xml:space="preserve">
+    <value>試験は公開中です</value>
+  </data>
   <data name="Exam overview" xml:space="preserve">
     <value>試験概要</value>
   </data>
@@ -164,6 +179,12 @@
   </data>
   <data name="Exam setup" xml:space="preserve">
     <value>試験設定</value>
+  </data>
+  <data name="Exam terminated" xml:space="preserve">
+    <value>試験終了</value>
+  </data>
+  <data name="Exam voided" xml:space="preserve">
+    <value>試験無効</value>
   </data>
   <data name="Export Pending Users" xml:space="preserve">
     <value>保留中のユーザーをエクスポート</value>
@@ -213,6 +234,9 @@
   <data name="Move Up" xml:space="preserve">
     <value>移動</value>
   </data>
+  <data name="Multiple choice" xml:space="preserve">
+    <value>複数選択</value>
+  </data>
   <data name="New attempts are not currently available." xml:space="preserve">
     <value>現在、新しい受験は利用できません。</value>
   </data>
@@ -228,8 +252,20 @@
   <data name="No questions yet" xml:space="preserve">
     <value>まだ質問はありません</value>
   </data>
+  <data name="Not allowed" xml:space="preserve">
+    <value>不可</value>
+  </data>
+  <data name="Not passed yet" xml:space="preserve">
+    <value>未合格</value>
+  </data>
   <data name="Notify employees who have not completed the exam." xml:space="preserve">
     <value>試験を完了していない従業員に通知します。</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
   </data>
   <data name="Open this exam for assigned employees." xml:space="preserve">
     <value>割り当てられた従業員にこの試験を公開します。</value>
@@ -248,6 +284,9 @@
   </data>
   <data name="Participation" xml:space="preserve">
     <value>参加</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>合格</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>合格点</value>
@@ -270,6 +309,9 @@
   <data name="Poll Info" xml:space="preserve">
     <value>投票情報</value>
   </data>
+  <data name="Public" xml:space="preserve">
+    <value>公開</value>
+  </data>
   <data name="Publish" xml:space="preserve">
     <value>公開</value>
   </data>
@@ -281,6 +323,9 @@
   </data>
   <data name="Questions" xml:space="preserve">
     <value>質問</value>
+  </data>
+  <data name="Registered employees" xml:space="preserve">
+    <value>登録済み従業員</value>
   </data>
   <data name="Remind" xml:space="preserve">
     <value>リマインダー</value>
@@ -306,6 +351,9 @@
   <data name="Review settings" xml:space="preserve">
     <value>設定を確認</value>
   </data>
+  <data name="Selected roles" xml:space="preserve">
+    <value>選択されたロール</value>
+  </data>
   <data name="Send reminder" xml:space="preserve">
     <value>リマインダーを送信</value>
   </data>
@@ -315,6 +363,12 @@
   <data name="Shuffle questions" xml:space="preserve">
     <value>問題をシャッフル</value>
   </data>
+  <data name="Single choice" xml:space="preserve">
+    <value>単一選択</value>
+  </data>
+  <data name="Start exam" xml:space="preserve">
+    <value>試験を開始</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>ステータス</value>
   </data>
@@ -323,6 +377,12 @@
   </data>
   <data name="Stop new attempts while keeping the exam and its results." xml:space="preserve">
     <value>試験とその結果を保持したまま、新しい試行を停止します。</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="Take again" xml:space="preserve">
+    <value>再受験</value>
   </data>
   <data name="Terminate" xml:space="preserve">
     <value>終了</value>

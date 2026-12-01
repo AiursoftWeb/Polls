@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Batal</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Pilih tenggat waktu di masa depan. Menyimpan akan membuka kembali ujian untuk percobaan baru.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Pilih tanggal dan waktu yang lebih akhir untuk memulai percobaan baru.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Batas waktu saat ini</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Ketersediaan baru</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Buka Ulang Ujian</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Simpan batas waktu baru</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Jadwal</value>

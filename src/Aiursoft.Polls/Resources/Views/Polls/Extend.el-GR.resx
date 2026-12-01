@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
   </data>
+  <data name="Choose a future deadline. Saving will reopen the exam for new attempts." xml:space="preserve">
+    <value>Επιλέξτε μια μελλοντική προθεσμία. Η αποθήκευση θα ξανανοίξει το εξεταστικό για νέες προσπάθειες.</value>
+  </data>
+  <data name="Choose a later date and time for starting new attempts." xml:space="preserve">
+    <value>Επιλέξτε μια μεταγενέστερη ημερομηνία και ώρα για την έναρξη νέων προσπαθειών.</value>
+  </data>
   <data name="Current deadline" xml:space="preserve">
     <value>Τρέχουσα προθεσμία</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="New availability" xml:space="preserve">
     <value>Νέα διαθεσιμότητα</value>
+  </data>
+  <data name="Reopen exam" xml:space="preserve">
+    <value>Επαναάνοιξη εξετάσης</value>
+  </data>
+  <data name="Save new deadline" xml:space="preserve">
+    <value>Αποθήκευση νέου ορίου</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>Προγραμματισμός</value>

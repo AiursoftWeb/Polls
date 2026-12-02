@@ -35,20 +35,20 @@
                 };
                 var stateText = poll.State switch
                 {
-                    PollState.Draft => Localizer["Draft"],
-                    PollState.Published => Localizer["Published"],
-                    PollState.Completed => Localizer["Completed"],
-                    PollState.Terminated => Localizer["Terminated"],
-                    PollState.Void => Localizer["Void"],
-                    _ => Localizer[poll.State.ToString()]
+                    PollState.Draft => Localizer["Draft"].Value,
+                    PollState.Published => Localizer["Published"].Value,
+                    PollState.Completed => Localizer["Completed"].Value,
+                    PollState.Terminated => Localizer["Terminated"].Value,
+                    PollState.Void => Localizer["Void"].Value,
+                    _ => poll.State.ToString()
                 };
                 var accessText = poll.AccessType switch
                 {
-                    AccessType.Public => Localizer["Public"],
-                    AccessType.RegisteredOnly => Localizer["Registered employees"],
-                    AccessType.RoleBased => Localizer["Role based"],
-                    AccessType.Assigned => Localizer["Assigned employees"],
-                    _ => Localizer[poll.AccessType.ToString()]
+                    AccessType.Public => Localizer["Public"].Value,
+                    AccessType.RegisteredOnly => Localizer["Registered employees"].Value,
+                    AccessType.RoleBased => Localizer["Role based"].Value,
+                    AccessType.Assigned => Localizer["Assigned employees"].Value,
+                    _ => poll.AccessType.ToString()
                 };
 
                 <div class="col-12 col-md-6 col-xl-4">

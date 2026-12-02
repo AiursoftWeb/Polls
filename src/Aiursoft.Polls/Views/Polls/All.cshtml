@@ -21,11 +21,12 @@
                     @foreach (var poll in Model.ManagedPolls)
                     {
                         var stateClass = poll.State switch { PollState.Published => "text-success", PollState.Completed => "text-info", PollState.Terminated => "text-warning", PollState.Void => "text-danger", _ => "text-secondary" };
-                        var accessText = poll.AccessType switch { AccessType.Public => Localizer["Public"], AccessType.RegisteredOnly => Localizer["Registered employees"], AccessType.RoleBased => Localizer["Role based"], AccessType.Assigned => Localizer["Assigned"], _ => Localizer[poll.AccessType.ToString()] };
+                        var stateText = poll.State switch { PollState.Draft => Localizer["Draft"].Value, PollState.Published => Localizer["Published"].Value, PollState.Completed => Localizer["Completed"].Value, PollState.Terminated => Localizer["Terminated"].Value, PollState.Void => Localizer["Void"].Value, _ => poll.State.ToString() };
+                        var accessText = poll.AccessType switch { AccessType.Public => Localizer["Public"].Value, AccessType.RegisteredOnly => Localizer["Registered employees"].Value, AccessType.RoleBased => Localizer["Role based"].Value, AccessType.Assigned => Localizer["Assigned"].Value, _ => poll.AccessType.ToString() };
                         <tr>
                             <td class="ps-4"><div class="fw-semibold">@poll.Title</div><div class="text-muted small">@poll.QuestionsPerAttempt @Localizer["questions"] · @poll.DurationMinutes @Localizer["minutes"]</div></td>
                             <td>@(poll.CreatedBy?.DisplayName ?? Localizer["System"].Value)</td>
-                            <td><span class="exam-state-label @stateClass"><span class="exam-state-dot"></span>@Localizer[poll.State.ToString()]</span></td>
+                            <td><span class="exam-state-label @stateClass"><span class="exam-state-dot"></span>@stateText</span></td>
                             <td><span class="d-inline-flex align-items-center gap-1"><i data-lucide="users" style="width: 14px; height: 14px;"></i>@accessText</span></td>
                             <td><span data-utc-time="@poll.Deadline.ToHtmlDateTime()"></span></td>
                             <td class="text-end pe-4"><a asp-action="Details" asp-route-id="@poll.Id" class="btn btn-outline-primary btn-sm">@Localizer["Open"]</a></td>

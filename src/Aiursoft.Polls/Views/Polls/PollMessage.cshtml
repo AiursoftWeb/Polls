@@ -8,17 +8,17 @@
                     <i class="align-middle @Model.IconColor" data-lucide="@Model.Icon" style="width: 64px; height: 64px;"></i>
                 </div>
 
-                <h1 class="h3 mb-3">@Localizer[Model.Message]</h1>
+                <h1 class="h3 mb-3">@Model.Message</h1>
 
                 <p class="lead text-muted mb-4 mx-auto" style="max-width: 500px;">
-                    @Localizer[Model.SubMessage]
+                    @Model.SubMessage
                 </p>
 
                 <div class="mt-4">
                     @if (!string.IsNullOrEmpty(Model.ButtonUrl))
                     {
                         <a href="@Model.ButtonUrl" class="btn btn-primary btn-lg px-4">
-                             @Localizer[Model.ButtonText ?? "Continue"]
+                             @(Model.ButtonText ?? Localizer["Continue"].Value)
                         </a>
                     }
                     <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary btn-lg px-4 ms-2">

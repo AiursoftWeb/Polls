@@ -42,6 +42,9 @@
   <data name="Audience" xml:space="preserve">
     <value>Public</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Completat</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Copiat!</value>
   </data>
@@ -59,6 +62,9 @@
   </data>
   <data name="Details" xml:space="preserve">
     <value>Detalii</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Ciornă</value>
   </data>
   <data name="Exam" xml:space="preserve">
     <value>Examen</value>
@@ -87,6 +93,9 @@
   <data name="Public" xml:space="preserve">
     <value>Public</value>
   </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicat</value>
+  </data>
   <data name="Registered employees" xml:space="preserve">
     <value>Angajați înregistrați</value>
   </data>
@@ -105,8 +114,14 @@
   <data name="System Polls" xml:space="preserve">
     <value>Sondaje de sistem</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Terminat</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titlu</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Anulat</value>
   </data>
   <data name="exams" xml:space="preserve">
     <value>examine</value>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="The creator has not yet published this poll. Please come back later." xml:space="preserve">
+    <value>作成者はまだこの投票を公開していません。後で再度ご確認ください。</value>
+  </data>
+  <data name="The deadline for this poll has passed. You can no longer submit your response." xml:space="preserve">
+    <value>この投票の締切は過ぎました。もう回答を提出できません。</value>
+  </data>
+  <data name="The exam may not be published yet or its availability window has ended." xml:space="preserve">
+    <value>試験がまだ公開されていないか、利用可能期間が終了した可能性があります。</value>
+  </data>
+  <data name="The poll might be a draft or has already closed." xml:space="preserve">
+    <value>この投票は下書きであるか、すでに終了している可能性があります。</value>
+  </data>
+  <data name="This exam is not active." xml:space="preserve">
+    <value>この試験は現在有効ではありません。</value>
+  </data>
+  <data name="This poll has ended." xml:space="preserve">
+    <value>この投票は終了しました。</value>
+  </data>
+  <data name="This poll is not active." xml:space="preserve">
+    <value>この投票は現在有効ではありません。</value>
+  </data>
+  <data name="This poll is not yet open." xml:space="preserve">
+    <value>この投票はまだ開始されていません。</value>
+  </data>
+  <data name="View Results" xml:space="preserve">
+    <value>結果を表示</value>
+  </data>
+
+</root>

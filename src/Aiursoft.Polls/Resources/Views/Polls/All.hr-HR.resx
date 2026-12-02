@@ -33,11 +33,17 @@
   <data name="Audience" xml:space="preserve">
     <value>Publika</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Završeno</value>
+  </data>
   <data name="Create exam" xml:space="preserve">
     <value>Kreiraj ispit</value>
   </data>
   <data name="Deadline" xml:space="preserve">
     <value>Rok</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Nacrt</value>
   </data>
   <data name="Exam" xml:space="preserve">
     <value>Ispit</value>
@@ -60,6 +66,9 @@
   <data name="Public" xml:space="preserve">
     <value>Javna</value>
   </data>
+  <data name="Published" xml:space="preserve">
+    <value>Objavljeno</value>
+  </data>
   <data name="Registered employees" xml:space="preserve">
     <value>Prijavljeni zaposlenici</value>
   </data>
@@ -74,6 +83,12 @@
   </data>
   <data name="System" xml:space="preserve">
     <value>Sustav</value>
+  </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Prekinuto</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Poništeno</value>
   </data>
   <data name="exams" xml:space="preserve">
     <value>ispita</value>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="The creator has not yet published this poll. Please come back later." xml:space="preserve">
+    <value>Oprettelsen har endnu ikke publiceret denne afstemning. Kom venligst igen senere.</value>
+  </data>
+  <data name="The deadline for this poll has passed. You can no longer submit your response." xml:space="preserve">
+    <value>Fristen for denne afstemning er udløbet. Du kan ikke længere aflevere dit svar.</value>
+  </data>
+  <data name="The exam may not be published yet or its availability window has ended." xml:space="preserve">
+    <value>Prøven er muligvis ikke offentliggjort endnu, eller dens tilgængelighedsperiode er afsluttet.</value>
+  </data>
+  <data name="The poll might be a draft or has already closed." xml:space="preserve">
+    <value>Afstemningen kan være en udkast eller er allerede lukket.</value>
+  </data>
+  <data name="This exam is not active." xml:space="preserve">
+    <value>Denne eksamen er ikke aktiv.</value>
+  </data>
+  <data name="This poll has ended." xml:space="preserve">
+    <value>Denne afstemning er slut.</value>
+  </data>
+  <data name="This poll is not active." xml:space="preserve">
+    <value>Denne afstemning er ikke aktiv.</value>
+  </data>
+  <data name="This poll is not yet open." xml:space="preserve">
+    <value>Denne afstemning er endnu ikke åbnet.</value>
+  </data>
+  <data name="View Results" xml:space="preserve">
+    <value>Se resultater</value>
+  </data>
+
+</root>

@@ -27,20 +27,20 @@
     };
     var stateTitle = Model.Poll.State switch
     {
-        PollState.Draft => Localizer["Draft exam"],
-        PollState.Published => Localizer["Exam is open"],
-        PollState.Completed => Localizer["Exam completed"],
-        PollState.Terminated => Localizer["Exam terminated"],
-        PollState.Void => Localizer["Exam voided"],
-        _ => Localizer[Model.Poll.State.ToString()]
+        PollState.Draft => Localizer["Draft exam"].Value,
+        PollState.Published => Localizer["Exam is open"].Value,
+        PollState.Completed => Localizer["Exam completed"].Value,
+        PollState.Terminated => Localizer["Exam terminated"].Value,
+        PollState.Void => Localizer["Exam voided"].Value,
+        _ => Model.Poll.State.ToString()
     };
     var accessText = Model.Poll.AccessType switch
     {
-        AccessType.Public => Localizer["Public"],
-        AccessType.RegisteredOnly => Localizer["Registered employees"],
-        AccessType.RoleBased => Localizer["Selected roles"],
-        AccessType.Assigned => Localizer["Assigned employees and roles"],
-        _ => Localizer[Model.Poll.AccessType.ToString()]
+        AccessType.Public => Localizer["Public"].Value,
+        AccessType.RegisteredOnly => Localizer["Registered employees"].Value,
+        AccessType.RoleBased => Localizer["Selected roles"].Value,
+        AccessType.Assigned => Localizer["Assigned employees and roles"].Value,
+        _ => Model.Poll.AccessType.ToString()
     };
 }
 

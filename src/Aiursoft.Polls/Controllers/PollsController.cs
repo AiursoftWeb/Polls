@@ -10,6 +10,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.Polls.Controllers;
 
@@ -20,7 +21,8 @@ public class PollsController(
     UserManager<User> userManager,
     RoleManager<IdentityRole> roleManager,
     ServiceTaskQueue taskQueue,
-    ExamAttemptService attemptService) : Controller
+    ExamAttemptService attemptService,
+    IStringLocalizer<PollsController> localizer) : Controller
 {
     // ==================== Helper Methods ====================
 
@@ -929,8 +931,8 @@ public class PollsController(
         {
             return this.SimpleView(new PollMessageViewModel
             {
-                Message = "This poll is not yet open.",
-                SubMessage = "The creator has not yet published this poll. Please come back later.",
+                Message = localizer["This poll is not yet open."],
+                SubMessage = localizer["The creator has not yet published this poll. Please come back later."],
                 Icon = "calendar",
                 IconColor = "text-info"
             }, "PollMessage");
@@ -940,11 +942,11 @@ public class PollsController(
         {
             return this.SimpleView(new PollMessageViewModel
             {
-                Message = "This poll has ended.",
-                SubMessage = "The deadline for this poll has passed. You can no longer submit your response.",
+                Message = localizer["This poll has ended."],
+                SubMessage = localizer["The deadline for this poll has passed. You can no longer submit your response."],
                 Icon = "clock",
                 IconColor = "text-warning",
-                ButtonText = "View Results",
+                ButtonText = localizer["View Results"],
                 ButtonUrl = Url.Action(nameof(Results), new { id = poll.Id })
             }, "PollMessage");
         }
@@ -989,8 +991,8 @@ public class PollsController(
         {
             return this.SimpleView(new PollMessageViewModel
             {
-                Message = "This poll is not active.",
-                SubMessage = "The poll might be a draft or has already closed.",
+                Message = localizer["This poll is not active."],
+                SubMessage = localizer["The poll might be a draft or has already closed."],
                 Icon = "alert-circle",
                 IconColor = "text-warning"
             }, "PollMessage");
@@ -1149,10 +1151,12 @@ public class PollsController(
         {
             return this.SimpleView(new PollMessageViewModel
             {
-                Message = poll.State == PollState.Draft ? "This poll is not yet open." : "This exam is not active.",
+                Message = poll.State == PollState.Draft
+                    ? localizer["This poll is not yet open."]
+                    : localizer["This exam is not active."],
                 SubMessage = poll.State == PollState.Draft
-                    ? "The creator has not yet published this poll. Please come back later."
-                    : "The exam may not be published yet or its availability window has ended.",
+                    ? localizer["The creator has not yet published this poll. Please come back later."]
+                    : localizer["The exam may not be published yet or its availability window has ended."],
                 Icon = "clock",
                 IconColor = "text-warning"
             }, "PollMessage");

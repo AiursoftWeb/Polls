@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="The creator has not yet published this poll. Please come back later." xml:space="preserve">
+    <value>Creatorul nu a publicat încă acest sondaj. Vă rugăm să reveniți mai târziu.</value>
+  </data>
+  <data name="The deadline for this poll has passed. You can no longer submit your response." xml:space="preserve">
+    <value>Termenul limită pentru acest sondaj a expirat. Nu mai puteți trimite răspunsul dvs.</value>
+  </data>
+  <data name="The exam may not be published yet or its availability window has ended." xml:space="preserve">
+    <value>Examenul poate să nu fie publicat încă sau perioada de disponibilitate a expirat.</value>
+  </data>
+  <data name="The poll might be a draft or has already closed." xml:space="preserve">
+    <value>Sondajul ar putea fi un proiect sau s-a încheiat deja.</value>
+  </data>
+  <data name="This exam is not active." xml:space="preserve">
+    <value>Acest examen nu este activ.</value>
+  </data>
+  <data name="This poll has ended." xml:space="preserve">
+    <value>Acest sondaj s-a încheiat.</value>
+  </data>
+  <data name="This poll is not active." xml:space="preserve">
+    <value>Acest sondaj nu este activ.</value>
+  </data>
+  <data name="This poll is not yet open." xml:space="preserve">
+    <value>Acest sondaj nu este încă deschis.</value>
+  </data>
+  <data name="View Results" xml:space="preserve">
+    <value>Vezi rezultatele</value>
+  </data>
+
+</root>

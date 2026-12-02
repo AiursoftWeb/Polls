@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="The creator has not yet published this poll. Please come back later." xml:space="preserve">
+    <value>建立者尚未發布此投票。請稍後再回來。</value>
+  </data>
+  <data name="The deadline for this poll has passed. You can no longer submit your response." xml:space="preserve">
+    <value>呢個投票嘅截止日期已經過咗，你而家唔可以再提交你嘅回應。</value>
+  </data>
+  <data name="The exam may not be published yet or its availability window has ended." xml:space="preserve">
+    <value>考試可能尚未發布，或其有效期已結束。</value>
+  </data>
+  <data name="The poll might be a draft or has already closed." xml:space="preserve">
+    <value>該投票可能係草稿，或者已經結束。</value>
+  </data>
+  <data name="This exam is not active." xml:space="preserve">
+    <value>此考試目前未生效。</value>
+  </data>
+  <data name="This poll has ended." xml:space="preserve">
+    <value>呢個投票已經結束。</value>
+  </data>
+  <data name="This poll is not active." xml:space="preserve">
+    <value>此投票目前未生效。</value>
+  </data>
+  <data name="This poll is not yet open." xml:space="preserve">
+    <value>呢個投票尚未開放。</value>
+  </data>
+  <data name="View Results" xml:space="preserve">
+    <value>查看結果</value>
+  </data>
+
+</root>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="The creator has not yet published this poll. Please come back later." xml:space="preserve">
+    <value>Người tạo chưa công bố cuộc khảo sát này. Vui lòng quay lại sau.</value>
+  </data>
+  <data name="The deadline for this poll has passed. You can no longer submit your response." xml:space="preserve">
+    <value>Thời hạn cho cuộc thăm dò này đã hết. Bạn không thể gửi câu trả lời của mình nữa.</value>
+  </data>
+  <data name="The exam may not be published yet or its availability window has ended." xml:space="preserve">
+    <value>Bài thi có thể chưa được công bố hoặc thời hạn tham gia đã kết thúc.</value>
+  </data>
+  <data name="The poll might be a draft or has already closed." xml:space="preserve">
+    <value>Cuộc khảo sát có thể là bản nháp hoặc đã kết thúc.</value>
+  </data>
+  <data name="This exam is not active." xml:space="preserve">
+    <value>Bài kiểm tra này không còn hoạt động.</value>
+  </data>
+  <data name="This poll has ended." xml:space="preserve">
+    <value>Cuộc khảo sát này đã kết thúc.</value>
+  </data>
+  <data name="This poll is not active." xml:space="preserve">
+    <value>Cuộc thăm dò này không hoạt động.</value>
+  </data>
+  <data name="This poll is not yet open." xml:space="preserve">
+    <value>Cuộc thăm dò này chưa được mở.</value>
+  </data>
+  <data name="View Results" xml:space="preserve">
+    <value>Xem kết quả</value>
+  </data>
+
+</root>

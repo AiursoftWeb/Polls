@@ -21,5 +21,8 @@
       <data name="Back to Home" xml:space="preserve">
     <value>Επιστροφή στην αρχική σελίδα</value>
   </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
 
 </root>

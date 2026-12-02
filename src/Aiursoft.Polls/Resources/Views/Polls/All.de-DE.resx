@@ -42,6 +42,9 @@
   <data name="Audience" xml:space="preserve">
     <value>Zielgruppe</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Abgeschlossen</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Kopiert!</value>
   </data>
@@ -59,6 +62,9 @@
   </data>
   <data name="Details" xml:space="preserve">
     <value>Details</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Entwurf</value>
   </data>
   <data name="Exam" xml:space="preserve">
     <value>Prüfung</value>
@@ -87,6 +93,9 @@
   <data name="Public" xml:space="preserve">
     <value>Öffentlich</value>
   </data>
+  <data name="Published" xml:space="preserve">
+    <value>Veröffentlicht</value>
+  </data>
   <data name="Registered employees" xml:space="preserve">
     <value>Registrierte Mitarbeiter</value>
   </data>
@@ -105,8 +114,14 @@
   <data name="System Polls" xml:space="preserve">
     <value>System-Umfragen</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Beendet</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titel</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Ungültig</value>
   </data>
   <data name="exams" xml:space="preserve">
     <value>Prüfungen</value>

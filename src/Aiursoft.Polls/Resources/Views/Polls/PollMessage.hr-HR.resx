@@ -21,5 +21,8 @@
       <data name="Back to Home" xml:space="preserve">
     <value>Natrag na početnu</value>
   </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Nastavi</value>
+  </data>
 
 </root>

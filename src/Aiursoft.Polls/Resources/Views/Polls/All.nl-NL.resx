@@ -42,6 +42,9 @@
   <data name="Audience" xml:space="preserve">
     <value>Doelgroep</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Voltooid</value>
+  </data>
   <data name="Copied!" xml:space="preserve">
     <value>Gekopieerd!</value>
   </data>
@@ -59,6 +62,9 @@
   </data>
   <data name="Details" xml:space="preserve">
     <value>Details</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Concept</value>
   </data>
   <data name="Exam" xml:space="preserve">
     <value>Examen</value>
@@ -87,6 +93,9 @@
   <data name="Public" xml:space="preserve">
     <value>Openbaar</value>
   </data>
+  <data name="Published" xml:space="preserve">
+    <value>Gepubliceerd</value>
+  </data>
   <data name="Registered employees" xml:space="preserve">
     <value>Geregistreerde werknemers</value>
   </data>
@@ -105,8 +114,14 @@
   <data name="System Polls" xml:space="preserve">
     <value>Systeempeilingen</value>
   </data>
+  <data name="Terminated" xml:space="preserve">
+    <value>Beëindigd</value>
+  </data>
   <data name="Title" xml:space="preserve">
     <value>Titel</value>
+  </data>
+  <data name="Void" xml:space="preserve">
+    <value>Vergevallen</value>
   </data>
   <data name="exams" xml:space="preserve">
     <value>examens</value>

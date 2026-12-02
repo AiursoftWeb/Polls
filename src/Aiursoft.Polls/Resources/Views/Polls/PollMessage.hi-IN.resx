@@ -21,5 +21,8 @@
       <data name="Back to Home" xml:space="preserve">
     <value>होम पेज पर वापस</value>
   </data>
+  <data name="Continue" xml:space="preserve">
+    <value>जारी रखें</value>
+  </data>
 
 </root>

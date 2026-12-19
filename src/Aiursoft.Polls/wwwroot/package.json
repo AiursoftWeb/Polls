@@ -8,7 +8,7 @@
     "@aiursoft/uistack": "^2.0.47",
     "dropify": "^0.2.2",
     "echarts": "6.1.0",
-    "sweetalert2": "^11.26.26"
+    "sweetalert2": "^11.26.28"
   },
   "keep": {
     "@aiursoft/uistack": "dist",

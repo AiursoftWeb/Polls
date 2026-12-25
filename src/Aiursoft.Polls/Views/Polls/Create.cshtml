@@ -68,7 +68,12 @@
                             </div>
                             <div class="col-md-6">
                                 <label asp-for="AccessType" class="form-label">@Localizer["Who can take this exam"]</label>
-                                <select asp-for="AccessType" asp-items="Html.GetEnumSelectList<AccessType>()" class="form-select" id="accessTypeSelect"></select>
+                                <select asp-for="AccessType" class="form-select" id="accessTypeSelect">
+                                    <option value="@((int)AccessType.Public)">@Localizer["Public"]</option>
+                                    <option value="@((int)AccessType.RegisteredOnly)">@Localizer["Registered users only"]</option>
+                                    <option value="@((int)AccessType.RoleBased)">@Localizer["Role-based"]</option>
+                                    <option value="@((int)AccessType.Assigned)">@Localizer["Assigned"]</option>
+                                </select>
                             </div>
                         </div>
                     </div>
@@ -76,7 +81,7 @@
 
                 <section class="exam-card exam-form-section d-none" id="roleSection">
                     <div class="card-header">
-                        <h2 class="exam-section-title"><span class="section-icon"><i data-lucide="users"></i></span>@Localizer["Allowed roles"]</h2>
+                        <h2 class="exam-section-title"><span class="section-icon"><i data-lucide="users"></i></span>@Localizer["Allowed Roles"]</h2>
                         <p class="exam-subtitle">@Localizer["Every employee in a selected role can take the exam."]</p>
                     </div>
                     <div class="card-body">
@@ -152,7 +157,11 @@
                         </div>
 
                         <h3 class="h6 border-top pt-4 mt-4 mb-3">@Localizer["Results and feedback"]</h3>
-                        <div class="mb-3"><label asp-for="Visibility" class="form-label"></label><select asp-for="Visibility" asp-items="Html.GetEnumSelectList<ResultVisibility>()" class="form-select"></select></div>
+                        <div class="mb-3"><label asp-for="Visibility" class="form-label"></label><select asp-for="Visibility" class="form-select">
+                            <option value="@((int)ResultVisibility.CreatorOnly)">@Localizer["Creator only"]</option>
+                            <option value="@((int)ResultVisibility.Participants)">@Localizer["Participants"]</option>
+                            <option value="@((int)ResultVisibility.Public)">@Localizer["Public"]</option>
+                        </select></div>
                         <div class="row g-3">
                             <div class="col-md-6"><label asp-for="PassMessage" class="form-label">@Localizer["Pass message"]</label><textarea asp-for="PassMessage" class="form-control" rows="3"></textarea></div>
                             <div class="col-md-6"><label asp-for="FailMessage" class="form-label">@Localizer["Fail message"]</label><textarea asp-for="FailMessage" class="form-control" rows="3"></textarea></div>

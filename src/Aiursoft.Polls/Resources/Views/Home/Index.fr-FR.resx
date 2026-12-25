@@ -325,7 +325,7 @@
     <value>Page de discussions</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native Docker</value>
+    <value>Natif Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Conteneurisé pour le déploiement</value>
@@ -472,7 +472,7 @@
     <value>Configuration générique</value>
   </data>
   <data name="Generic survey tools are often overpriced and harvest your data. Aiursoft Polls provides a clean, fast, and private alternative that you can host yourself. We focus on simplicity and security, so you can focus on your questions." xml:space="preserve">
-    <value>Les outils d&apos;enquête génériques sont souvent surévalués et exploitent vos données. Aiursoft Polls offre une alternative propre, rapide et privée que vous pouvez héberger vous-même. Nous nous concentrons sur la simplicité et la sécurité, afin que vous puissiez vous concentrer sur vos questions.</value>
+    <value>Les outils d&apos;enquête génériques sont souvent hors de prix et exploitent vos données. Aiursoft Polls offre une alternative propre, rapide et privée que vous pouvez héberger vous-même. Nous nous concentrons sur la simplicité et la sécurité, afin que vous puissiez vous concentrer sur vos questions.</value>
   </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
@@ -847,7 +847,7 @@
     <value>Gestion des rôles et des accès</value>
   </data>
   <data name="Role-Based Voting" xml:space="preserve">
-    <value>Vote basée sur les rôles</value>
+    <value>Vote basé sur les rôles</value>
   </data>
   <data name="Roles are automatically synchronized from your identity provider." xml:space="preserve">
     <value>Les rôles sont automatiquement synchronisés à partir de votre fournisseur d&apos;identité.</value>
@@ -958,7 +958,7 @@
     <value>Verrouillage des soumissions</value>
   </data>
   <data name="Supports 28 languages out of the box for a truly global audience." xml:space="preserve">
-    <value>Prend en charge 28 langues dès la sortie de la boîte pour un public véritablement mondial.</value>
+    <value>Prend en charge 28 langues nativement pour un public véritablement mondial.</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Prise en charge de JetBrains Rider pour des corrections de style de code faciles.</value>

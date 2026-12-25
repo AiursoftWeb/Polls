@@ -91,7 +91,7 @@
     <value>จัดการแบบสำรวจทั้งหมด</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>จัดการการตั้งค่าทั่วโลก</value>
+    <value>จัดการการตั้งค่าส่วนกลาง</value>
   </data>
   <data name="Manage Polls" xml:space="preserve">
     <value>จัดการโพล</value>

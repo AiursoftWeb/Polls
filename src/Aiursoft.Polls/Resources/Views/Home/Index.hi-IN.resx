@@ -58,7 +58,7 @@
     <value>Aiursoft टेम्पलेट के साथ और अधिक हासिल करें</value>
   </data>
   <data name="Active Directory Integration" xml:space="preserve">
-    <value>सक्रिय निर्देशांक एकीकरण</value>
+    <value>Active Directory एकीकरण</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>प्रशासनिक साइट शामिल है</value>
@@ -253,7 +253,7 @@
     <value>कवरेज रिपोर्ट</value>
   </data>
   <data name="Create a poll" xml:space="preserve">
-    <value>पOLL बनाएं</value>
+    <value>पोल बनाएं</value>
   </data>
   <data name="Create complex surveys with multiple questions in a single poll, supporting various response types." xml:space="preserve">
     <value>एक ही पोल में कई प्रश्नों वाले जटिल सर्वेक्षण बनाएं, जिसमें विभिन्न प्रतिक्रिया प्रकारों का समर्थन किया जाता है।</value>
@@ -445,7 +445,7 @@
     <value>फुल स्टैक ओपन सोर्स</value>
   </data>
   <data name="Full audit trail for poll modifications and management actions." xml:space="preserve">
-    <value>पOLL संशोधनों और प्रबंधन कार्यों के लिए पूर्ण ऑडिट ट्रेल।</value>
+    <value>पोल संशोधनों और प्रबंधन कार्यों के लिए पूर्ण ऑडिट ट्रेल।</value>
   </data>
   <data name="Full control" xml:space="preserve">
     <value>पूर्ण नियंत्रण</value>
@@ -754,7 +754,7 @@
     <value>अनुमति खोज और सिंक</value>
   </data>
   <data name="Poll Features" xml:space="preserve">
-    <value>पूल की विशेषताएं</value>
+    <value>पोल की विशेषताएं</value>
   </data>
   <data name="Poll anywhere, in any language." xml:space="preserve">
     <value>कहीं भी, किसी भी भाषा में मतदान करें।</value>
@@ -844,10 +844,10 @@
     <value>भूमिका प्रतिबंध</value>
   </data>
   <data name="Role-Based Access" xml:space="preserve">
-    <value>भूमि-आधारित प्रवेश</value>
+    <value>भूमिका-आधारित एक्सेस</value>
   </data>
   <data name="Role-Based Voting" xml:space="preserve">
-    <value>भूमि-आधारित वोटिंग</value>
+    <value>भूमिका-आधारित वोटिंग</value>
   </data>
   <data name="Roles are automatically synchronized from your identity provider." xml:space="preserve">
     <value>भूमिकाएं आपके पहचान प्रदाता से स्वचालित रूप से सिंक की जाती हैं।</value>
@@ -955,7 +955,7 @@
     <value>MS नीति के अधीन</value>
   </data>
   <data name="Submission Locking" xml:space="preserve">
-    <value>समर्पण लॉकिंग</value>
+    <value>सबमिशन लॉकिंग</value>
   </data>
   <data name="Supports 28 languages out of the box for a truly global audience." xml:space="preserve">
     <value>28 भाषाओं का समर्थन तुरंत किया जाता है, जो वास्तव में वैश्विक दर्शकों के लिए है।</value>

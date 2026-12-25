@@ -40,7 +40,7 @@
     <value>Анонимный опрос (База данных не будет записывать информацию о пользователе)</value>
   </data>
   <data name="Any non-empty correct subset receives the same partial score. Selecting any wrong option uses the wrong-option score." xml:space="preserve">
-    <value>Любая непустая правильная подмножество получает одинаковый частичный балл. Выбор любого неверного варианта использует балл за неверный вариант.</value>
+    <value>Любое непустое правильное подмножество получает одинаковый частичный балл. Выбор любого неверного варианта использует балл за неверный вариант.</value>
   </data>
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>Назначьте экзамен непосредственно сотрудникам, ролям или обоим.</value>
@@ -97,7 +97,7 @@
     <value>Опишите назначение, область применения и необходимые подготовительные действия для сотрудников.</value>
   </data>
   <data name="Fail message" xml:space="preserve">
-    <value>Сообщение об ошибке</value>
+    <value>Сообщение о несдаче</value>
   </data>
   <data name="Fully correct" xml:space="preserve">
     <value>Полностью верно</value>
@@ -169,4 +169,22 @@
     <value>мин</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>Публичный</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Только зарегистрированные</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>По ролям</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Назначенные</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Только автор</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Участники</value>
+  </data>
 </root>

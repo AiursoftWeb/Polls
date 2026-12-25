@@ -97,7 +97,7 @@
     <value>Explique el propósito, el alcance y la preparación que los empleados deben completar.</value>
   </data>
   <data name="Fail message" xml:space="preserve">
-    <value>Mensaje de error</value>
+    <value>Mensaje de no superación</value>
   </data>
   <data name="Fully correct" xml:space="preserve">
     <value>Completamente correcto</value>
@@ -169,4 +169,22 @@
     <value>min</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>Público</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Solo usuarios registrados</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Basado en roles</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Asignado</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Solo el creador</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Participantes</value>
+  </data>
 </root>

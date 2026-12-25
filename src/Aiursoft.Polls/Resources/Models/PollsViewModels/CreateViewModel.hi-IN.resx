@@ -43,10 +43,10 @@
     <value>परिणाम दृश्यता</value>
   </data>
   <data name="Shuffle options" xml:space="preserve">
-    <value>विकल्पों को हिलाएँ</value>
+    <value>विकल्पों को शफ़ल करें</value>
   </data>
   <data name="Shuffle questions" xml:space="preserve">
-    <value>प्रश्नों को हिलाएं</value>
+    <value>प्रश्नों को शफ़ल करें</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
     <value>{0} आवश्यक है।</value>

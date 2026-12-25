@@ -148,7 +148,7 @@
     <value>ابدأ بالأساسيات. تُضاف الأسئلة بعد إنشاء الاختبار.</value>
   </data>
   <data name="The exam remains private and editable until you publish it." xml:space="preserve">
-    <value>تبقى الامتحان خاصًا وقابلًا للتعديل حتى تقوم بنشره.</value>
+    <value>يبقى الامتحان خاصًا وقابلًا للتعديل حتى تقوم بنشره.</value>
   </data>
   <data name="The settings employees need to understand before starting." xml:space="preserve">
     <value>الإعدادات التي يحتاج الموظفون إلى فهمها قبل البدء.</value>
@@ -169,4 +169,22 @@
     <value>دقيقة</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>المسجلون فقط</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>حسب الدور</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>مُعيّن</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>المنشئ فقط</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>المشاركون</value>
+  </data>
 </root>

@@ -151,7 +151,7 @@
     <value>مشاركات نشطة</value>
   </data>
   <data name="{0} and {1} other user" xml:space="preserve">
-    <value>{0} ومستخدم آخر واحد</value>
+    <value>{0} و{1} مستخدم آخر</value>
   </data>
   <data name="{0} and {1} other users" xml:space="preserve">
     <value>{0} و{1} من المستخدمين الآخرين</value>

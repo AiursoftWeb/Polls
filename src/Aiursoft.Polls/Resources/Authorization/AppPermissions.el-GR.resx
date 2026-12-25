@@ -37,7 +37,7 @@
     <value>Επιτρέπει την τροποποίηση λεπτομερειών χρήστη, όπως ηλεκτρονικό ταχυδρομείο και ρόλους, και μπορεί επίσης να επαναφέρει κωδικούς πρόσβασης χρηστών.</value>
   </data>
   <data name="Allows super admins to manage any poll created by any user." xml:space="preserve">
-    <value>Επιτρέπει στους υπερεπιτρόπους να διαχειρίζονται οποιαδήποτε ψηφοφορία έχει δημιουργηθεί από οποιοδήποτε χρήστη.</value>
+    <value>Επιτρέπει στους υπερδιαχειριστές να διαχειρίζονται οποιαδήποτε ψηφοφορία έχει δημιουργηθεί από οποιοδήποτε χρήστη.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Επιτρέπει την μόνιμη διαγραφή ρόλων.</value>
@@ -97,7 +97,7 @@
     <value>Διαχείριση Ερωτηματολογίων</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Διαβάστε Δικαιώματα</value>
+    <value>Ανάγνωση Δικαιωμάτων</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>

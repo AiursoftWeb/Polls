@@ -325,7 +325,7 @@
     <value>Página de Discusiones</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native de Docker</value>
+    <value>Nativo de Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para despliegue</value>
@@ -526,7 +526,7 @@
     <value>Horizon incluido</value>
   </data>
   <data name="Host it yourself. No third-party trackers, no data harvesting. Your polls stay in your network." xml:space="preserve">
-    <value>Alojéelo usted mismo. Sin rastreadores de terceros, sin recopilación de datos. Sus encuestas permanecen en su red.</value>
+    <value>Alójelo usted mismo. Sin rastreadores de terceros, sin recopilación de datos. Sus encuestas permanecen en su red.</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>¿Cómo puedo obtener soporte?</value>

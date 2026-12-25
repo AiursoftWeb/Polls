@@ -64,7 +64,7 @@
     <value>Abbrechen</value>
   </data>
   <data name="Correct subset" xml:space="preserve">
-    <value>Korrekter Teilmenge</value>
+    <value>Korrekte Teilmenge</value>
   </data>
   <data name="Create" xml:space="preserve">
     <value>Erstellen</value>
@@ -91,13 +91,13 @@
     <value>Jeder Mitarbeiter in einer ausgewählten Rolle kann die Prüfung ablegen.</value>
   </data>
   <data name="Exam identity" xml:space="preserve">
-    <value>Kennenlernen der Prüfung</value>
+    <value>Prüfungsidentität</value>
   </data>
   <data name="Explain the purpose, scope and any preparation employees should complete." xml:space="preserve">
     <value>Beschreiben Sie den Zweck, den Umfang und die Vorbereitung, die die Mitarbeiter abschließen sollten.</value>
   </data>
   <data name="Fail message" xml:space="preserve">
-    <value>Fehlermeldung</value>
+    <value>Nichtbestehensnachricht</value>
   </data>
   <data name="Fully correct" xml:space="preserve">
     <value>Vollständig korrekt</value>
@@ -169,4 +169,22 @@
     <value>Min.</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>Öffentlich</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Nur registrierte Benutzer</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Rollenbasiert</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Zugewiesen</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Nur Ersteller</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Teilnehmer</value>
+  </data>
 </root>

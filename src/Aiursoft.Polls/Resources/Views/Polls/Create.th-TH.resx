@@ -169,4 +169,22 @@
     <value>นาที</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>สาธารณะ</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>เฉพาะผู้ใช้ที่ลงทะเบียน</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>ตามบทบาท</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>ผู้ที่ได้รับมอบหมาย</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>เฉพาะผู้สร้าง</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>ผู้เข้าร่วม</value>
+  </data>
 </root>

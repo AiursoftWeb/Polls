@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Any polls you created will become &apos;headless&apos; (ownerless) but will remain active for users to participate in." xml:space="preserve">
-    <value>您建立嘅任何投票會變成「無主」（冇擁有者），但會繼續開放俾用戶參與。</value>
+    <value>您建立的任何投票將變為「無主」（無擁有者），但仍會保持啟用狀態供用戶參與。</value>
   </data>
   <data name="Any submissions (votes) you have cast will be converted into anonymous votes to preserve the integrity of the poll results." xml:space="preserve">
     <value>您投出的所有票項將轉換為匿名投票，以確保民調結果的完整性。</value>

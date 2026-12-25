@@ -70,7 +70,7 @@
     <value>बनाएं</value>
   </data>
   <data name="Create Poll" xml:space="preserve">
-    <value>पOLL बनाएं</value>
+    <value>पोल बनाएं</value>
   </data>
   <data name="Create and add questions" xml:space="preserve">
     <value>प्रश्न बनाएं और जोड़ें</value>
@@ -121,7 +121,7 @@
     <value>उत्तीर्णता स्कोर</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
-    <value>प्रयास प्रति प्रश्न</value>
+    <value>प्रति प्रयास प्रश्न</value>
   </data>
   <data name="Randomize choices independently." xml:space="preserve">
     <value>विकल्प स्वतंत्र रूप से यादृच्छिक करें।</value>
@@ -169,4 +169,22 @@
     <value>मिनट</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>सार्वजनिक</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>केवल पंजीकृत</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>भूमिका-आधारित</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>नियत</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>केवल निर्माता</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>प्रतिभागी</value>
+  </data>
 </root>

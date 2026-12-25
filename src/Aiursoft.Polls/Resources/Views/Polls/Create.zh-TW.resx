@@ -169,4 +169,22 @@
     <value>分</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>公開</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>僅限已註冊使用者</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>基於角色</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>指定指派</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>僅建立者可見</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>參與者可見</value>
+  </data>
 </root>

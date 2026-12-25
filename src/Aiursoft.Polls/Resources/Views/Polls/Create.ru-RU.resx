@@ -45,6 +45,9 @@
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>Назначьте экзамен непосредственно сотрудникам, ролям или обоим.</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Назначенные</value>
+  </data>
   <data name="Assignments" xml:space="preserve">
     <value>Назначения</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Create exam" xml:space="preserve">
     <value>Создать экзамен</value>
   </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Только автор</value>
+  </data>
   <data name="Deadline" xml:space="preserve">
     <value>Срок</value>
   </data>
@@ -114,11 +120,17 @@
   <data name="On-call license assessment" xml:space="preserve">
     <value>Оценка лицензии дежурного</value>
   </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Участники</value>
+  </data>
   <data name="Pass message" xml:space="preserve">
     <value>Сообщение об успешной сдаче</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Пороговый балл</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>Публичный</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
     <value>Вопросы за попытку</value>
@@ -129,11 +141,17 @@
   <data name="Randomize sampled question order." xml:space="preserve">
     <value>Перемешивать порядок выбранных вопросов.</value>
   </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Только зарегистрированные</value>
+  </data>
   <data name="Result Visibility" xml:space="preserve">
     <value>Видимость результатов</value>
   </data>
   <data name="Results and feedback" xml:space="preserve">
     <value>Результаты и обратная связь</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>По ролям</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>Роли</value>
@@ -169,22 +187,4 @@
     <value>мин</value>
   </data>
 
-  <data name="Public" xml:space="preserve">
-    <value>Публичный</value>
-  </data>
-  <data name="Registered users only" xml:space="preserve">
-    <value>Только зарегистрированные</value>
-  </data>
-  <data name="Role-based" xml:space="preserve">
-    <value>По ролям</value>
-  </data>
-  <data name="Assigned" xml:space="preserve">
-    <value>Назначенные</value>
-  </data>
-  <data name="Creator only" xml:space="preserve">
-    <value>Только автор</value>
-  </data>
-  <data name="Participants" xml:space="preserve">
-    <value>Участники</value>
-  </data>
 </root>

@@ -76,7 +76,7 @@
     <value>Δημιουργία και προσθήκη ερωτήσεων</value>
   </data>
   <data name="Create draft" xml:space="preserve">
-    <value>Δημιουργία προσκόμισης</value>
+    <value>Δημιουργία προσχεδίου</value>
   </data>
   <data name="Create exam" xml:space="preserve">
     <value>Δημιουργία εξετάσης</value>
@@ -97,7 +97,7 @@
     <value>Εξηγήστε τον σκοπό, το πεδίο εφαρμογής και τις τυχόν προετοιμασίες που πρέπει να ολοκληρώσουν οι υπάλληλοι.</value>
   </data>
   <data name="Fail message" xml:space="preserve">
-    <value>Μήλος αποτυχίας</value>
+    <value>Μήνυμα αποτυχίας</value>
   </data>
   <data name="Fully correct" xml:space="preserve">
     <value>Σωστά</value>
@@ -142,7 +142,7 @@
     <value>Μοντέλο βαθμολόγησης</value>
   </data>
   <data name="Scoring, randomization, result visibility and feedback messages." xml:space="preserve">
-    <value>Βαθμολόγηση, τυποποίηση, ορατότητα αποτελεσμάτων και μηνύματα ανατροφοδότησης.</value>
+    <value>Βαθμολόγηση, τυχαιοποίηση, ορατότητα αποτελεσμάτων και μηνύματα ανατροφοδότησης.</value>
   </data>
   <data name="Start with the essentials. Questions are added after the exam is created." xml:space="preserve">
     <value>Ξεκινήστε με τα βασικά. Οι ερωτήσεις προστίθενται μετά τη δημιουργία του εξετάσεων.</value>
@@ -169,4 +169,22 @@
     <value>λεπ</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>Δημόσιο</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Μόνο εγγεγραμμένοι</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Βάσει ρόλων</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Ανατεθειμένο</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Μόνο ο δημιουργός</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Συμμετέχοντες</value>
+  </data>
 </root>

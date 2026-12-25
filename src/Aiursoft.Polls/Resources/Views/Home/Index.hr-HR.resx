@@ -67,7 +67,7 @@
     <value>Automatska prilagodba navigacije na temelju vaših upravljačkih dopuštenja.</value>
   </data>
   <data name="Automatically deploy to your Docker Swarm or Kubernetes clusters." xml:space="preserve">
-    <value>Automatski rasporedite na svoje Docker Swarm ili Kubernetes klasterе.</value>
+    <value>Automatski rasporedite na svoje Docker Swarm ili Kubernetes klastere.</value>
   </data>
   <data name="Automatically sync your organizational roles for voting restrictions." xml:space="preserve">
     <value>Automatski uskladite svoje organizacijske uloge za ograničenja glasanja.</value>

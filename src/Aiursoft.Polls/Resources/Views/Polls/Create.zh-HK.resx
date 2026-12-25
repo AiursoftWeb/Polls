@@ -160,7 +160,7 @@
     <value>輸入 0 可包含所有問題。</value>
   </data>
   <data name="What happens next" xml:space="preserve">
-    <value>接下來會發生咩</value>
+    <value>接下來會發生什麼</value>
   </data>
   <data name="Who can take this exam" xml:space="preserve">
     <value>誰可以參加此考試</value>
@@ -169,4 +169,22 @@
     <value>分鐘</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>公開</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>僅限已註冊用戶</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>基於角色</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>指定分配</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>僅建立者可見</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>參與者可見</value>
+  </data>
 </root>

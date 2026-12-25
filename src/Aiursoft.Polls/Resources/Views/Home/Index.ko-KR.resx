@@ -103,7 +103,7 @@
     <value>인공지능 번역</value>
   </data>
   <data name="Audit Logging" xml:space="preserve">
-    <value>감사 감사 로그</value>
+    <value>감사 로그</value>
   </data>
   <data name="Audit Trail" xml:space="preserve">
     <value>감사 기록</value>
@@ -325,7 +325,7 @@
     <value>토론 페이지</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker 네이티브</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>배포를 위한 Docker화</value>
@@ -436,7 +436,7 @@
     <value>자주 묻는 질문</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>아키텍처에서</value>
+    <value>아키텍트의 한마디</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>전체 RBAC</value>

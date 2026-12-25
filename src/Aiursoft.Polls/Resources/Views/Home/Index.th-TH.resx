@@ -256,7 +256,7 @@
     <value>สร้างแบบสำรวจ</value>
   </data>
   <data name="Create complex surveys with multiple questions in a single poll, supporting various response types." xml:space="preserve">
-    <value>สร้างแบบสำรวจที่ซับซ้อนพร้อมคำถามหลายข้อในการโหวดเดียว รองรับประเภทการตอบกลับที่หลากหลาย</value>
+    <value>สร้างแบบสำรวจที่ซับซ้อนพร้อมคำถามหลายข้อในการโหวตเดียว รองรับประเภทการตอบกลับที่หลากหลาย</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>ข้ามแพลตฟอร์ม</value>
@@ -775,7 +775,7 @@
     <value>ตั้งค่าล่วงหน้าและผ่านการทดสอบแล้ว</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
-    <value>ท่อ流水งานที่ตั้งค่าไว้ล่วงหน้าสำหรับ dev/prod</value>
+    <value>ไปป์ไลน์ที่ตั้งค่าไว้ล่วงหน้าสำหรับ dev/prod</value>
   </data>
   <data name="Prevent duplicate voting and unauthorized submissions." xml:space="preserve">
     <value>ป้องกันการลงคะแนนซ้ำและการส่งที่ไม่ได้รับอนุญาต</value>
@@ -997,7 +997,7 @@
     <value>นี่คือโครงการเทมเพลต ซึ่งเป็นจุดเริ่มต้นของการเดินทาง...</value>
   </data>
   <data name="Timezone-aware fields" xml:space="preserve">
-    <value>ฟิลด์ที่คำนึง到时เขต</value>
+    <value>ฟิลด์ที่รองรับเขตเวลา</value>
   </data>
   <data name="Traceable" xml:space="preserve">
     <value>ตรวจสอบย้อนหลังได้</value>

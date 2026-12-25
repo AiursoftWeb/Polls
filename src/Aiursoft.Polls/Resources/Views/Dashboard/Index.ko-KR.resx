@@ -136,7 +136,7 @@
     <value>내 투표 이력</value>
   </data>
   <data name="No to-do polls right now." xml:space="preserve">
-    <value>현재 진행 중인 투표를 없습니다.</value>
+    <value>현재 참여해야 할 투표가 없습니다.</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 연동</value>

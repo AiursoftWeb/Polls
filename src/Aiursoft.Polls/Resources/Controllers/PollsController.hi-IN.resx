@@ -28,7 +28,7 @@
     <value>परीक्षा अभी प्रकाशित नहीं की गई हो सकती है या उसकी उपलब्धता अवधि समाप्त हो चुकी है।</value>
   </data>
   <data name="The poll might be a draft or has already closed." xml:space="preserve">
-    <value>पolls एक ड्राफ्ट हो सकती है या पहले ही बंद हो चुकी है।</value>
+    <value>यह पोल ड्राफ्ट हो सकता है या पहले ही बंद हो चुका है।</value>
   </data>
   <data name="This exam is not active." xml:space="preserve">
     <value>यह परीक्षा सक्रिय नहीं है।</value>

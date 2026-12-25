@@ -169,4 +169,22 @@
     <value>分</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>公開</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>登録ユーザーのみ</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>ロール限定</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>割り当て済み</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>作成者のみ</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>参加者</value>
+  </data>
 </root>

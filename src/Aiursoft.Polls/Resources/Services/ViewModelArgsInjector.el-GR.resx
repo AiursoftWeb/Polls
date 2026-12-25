@@ -34,13 +34,13 @@
     <value>Aiursoft Πρότυπο</value>
   </data>
   <data name="All Polls" xml:space="preserve">
-    <value>Όλες οι Εκλογές</value>
+    <value>Όλες οι δημοσκοπήσεις</value>
   </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Λάθος Αίτημα</value>

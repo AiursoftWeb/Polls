@@ -22,7 +22,7 @@
     <value>ป้อนเวลาเป็น UTC</value>
   </data>
   <data name="This local time does not exist because the clocks change. Choose another time." xml:space="preserve">
-    <value>เวลาท้องถิ่นนี้ไม่มีการเปลี่ยนแปลงของนาฬิกา กรุณาเลือกเวลาอื่น</value>
+    <value>เวลาท้องถิ่นนี้ไม่มีอยู่จริงเนื่องจากการเปลี่ยนเวลาของนาฬิกา กรุณาเลือกเวลาอื่น</value>
   </data>
   <data name="Times are in your device&apos;s time zone." xml:space="preserve">
     <value>เวลาอยู่ในเขตเวลาของอุปกรณ์ของคุณ</value>

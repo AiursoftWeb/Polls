@@ -409,7 +409,7 @@
     <value>Детализированный RBAC</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
-    <value>Гибкая API</value>
+    <value>Гибкий API</value>
   </data>
   <data name="Flexible Management" xml:space="preserve">
     <value>Гибкое управление</value>
@@ -544,7 +544,7 @@
     <value>Поддержка IDE</value>
   </data>
   <data name="Identity Aware" xml:space="preserve">
-    <value>Осознание личности</value>
+    <value>Поддержка идентификации</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>Включено</value>

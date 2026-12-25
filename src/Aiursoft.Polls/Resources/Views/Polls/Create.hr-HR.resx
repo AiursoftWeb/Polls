@@ -27,9 +27,6 @@
   <data name="Allow another fresh attempt." xml:space="preserve">
     <value>Dozvolite novi pokušaj.</value>
   </data>
-  <data name="Allowed roles" xml:space="preserve">
-    <value>Dopuštene uloge</value>
-  </data>
   <data name="Any non-empty correct subset receives the same partial score. Selecting any wrong option uses the wrong-option score." xml:space="preserve">
     <value>Svaki netanji točan podskup dobiva isti djelomični bod. Odabir bilo koje pogrešne opcije koristi bod za pogrešnu opciju.</value>
   </data>

@@ -73,7 +73,7 @@
     <value>투표 생성</value>
   </data>
   <data name="Create and add questions" xml:space="preserve">
-    <value>문제 생성 및 추가</value>
+    <value>생성 후 문제 추가</value>
   </data>
   <data name="Create draft" xml:space="preserve">
     <value>초안 생성</value>
@@ -169,4 +169,22 @@
     <value>분</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>공개</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>등록된 사용자만</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>역할 기반</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>배정된 대상</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>작성자만</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>참가자</value>
+  </data>
 </root>

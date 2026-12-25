@@ -286,7 +286,7 @@
     <value>Day 1 コンプライアンス &amp; セキュリティ。</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Day 1 Ready</value>
+    <value>初日から利用可能</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Authentikとの深い統合テスト。Oktaと互換性あり。</value>
@@ -385,7 +385,7 @@
     <value>Entity Framework Core 付属</value>
   </data>
   <data name="Every modification to a poll is logged for full transparency and accountability." xml:space="preserve">
-    <value>.poll のすべての変更は、完全な透明性と説明責任のためにログに記録されます。</value>
+    <value>投票へのすべての変更は、完全な透明性と説明責任のためにログに記録されます。</value>
   </data>
   <data name="Everything you need for successful polling." xml:space="preserve">
     <value>成功した投票に必要なすべて。</value>
@@ -418,7 +418,7 @@
     <value>すべての人のために。</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect at Aiursoft</value>
+    <value>Aiursoft 創設者・アーキテクト</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>フレームワーク vs ソリューション</value>
@@ -874,7 +874,7 @@
     <value>セルフホスティング</value>
   </data>
   <data name="Set your polls to be public, restricted to registered users, or limited to specific organization roles." xml:space="preserve">
-    <value>ポルを公開、登録ユーザー限定、または特定の組織ロールに限定するように設定してください。</value>
+    <value>投票を公開、登録ユーザー限定、または特定の組織ロールに限定するように設定してください。</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>自信を持ってシフト</value>
@@ -901,7 +901,7 @@
     <value>ユーザーのシステム設定に自動的に適応するスマートダークモード。</value>
   </data>
   <data name="Specify exactly which roles can participate in each poll." xml:space="preserve">
-    <value>各_poll_でどのロールが参加できるかを正確に指定してください。</value>
+    <value>各投票でどのロールが参加できるかを正確に指定してください。</value>
   </data>
   <data name="Standard OIDC" xml:space="preserve">
     <value>標準 OIDC</value>

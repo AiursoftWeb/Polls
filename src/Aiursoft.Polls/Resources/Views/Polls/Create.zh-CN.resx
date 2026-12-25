@@ -169,4 +169,22 @@
     <value>分钟</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>公开</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>仅限注册用户</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>基于角色</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>指定分配</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>仅创建者可见</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>参与者可见</value>
+  </data>
 </root>

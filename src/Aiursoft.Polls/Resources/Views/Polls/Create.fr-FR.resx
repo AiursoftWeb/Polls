@@ -169,4 +169,22 @@
     <value>min</value>
   </data>
 
+  <data name="Public" xml:space="preserve">
+    <value>Public</value>
+  </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Utilisateurs inscrits uniquement</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Basé sur les rôles</value>
+  </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Attribué</value>
+  </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Créateur uniquement</value>
+  </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Participants</value>
+  </data>
 </root>

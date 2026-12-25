@@ -1102,7 +1102,7 @@
     <value>بدون إعداد (SQLite)</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>توصيل صفر</value>
+    <value>بدون إعدادات</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>تحقق صارم من الأكواد</value>

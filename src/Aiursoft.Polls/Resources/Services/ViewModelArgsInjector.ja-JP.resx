@@ -142,7 +142,7 @@
     <value>試験共有の管理</value>
   </data>
   <data name="My Polls" xml:space="preserve">
-    <value>マイポーリング</value>
+    <value>マイ投票</value>
   </data>
   <data name="Not Found" xml:space="preserve">
     <value>Not Found</value>
@@ -172,7 +172,7 @@
     <value>投票ダッシュボード</value>
   </data>
   <data name="Polls Management" xml:space="preserve">
-    <value>Polls Management</value>
+    <value>投票管理</value>
   </data>
   <data name="Profile" xml:space="preserve">
     <value>プロフィール</value>

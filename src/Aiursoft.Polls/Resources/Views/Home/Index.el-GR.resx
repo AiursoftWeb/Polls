@@ -286,7 +286,7 @@
     <value>Ημέρα 1 Συμμόρφωση &amp; Ασφάλεια.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Έτος 1 έτοιμο</value>
+    <value>Έτοιμο από την 1η ημέρα</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Ακριβής δοκιμή ενσωμάτωσης με Authentik. Συμβατό με Okta.</value>
@@ -313,7 +313,7 @@
     <value>Dev &amp; Prod</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
-    <value>DevOps Φυσικός</value>
+    <value>Εγγενές DevOps</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει αυτόματα και εμφανίζει τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
@@ -544,7 +544,7 @@
     <value>Υποστήριξη IDE</value>
   </data>
   <data name="Identity Aware" xml:space="preserve">
-    <value>Αισθητήρια Ταυτότητας</value>
+    <value>Επίγνωση ταυτότητας</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>Συμπεριλαμβανόμενο</value>
@@ -793,7 +793,7 @@
     <value>Ιδιοκτησιακό</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Ποιότητα Πύλης</value>
+    <value>Πύλη ποιότητας</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Εξουσιοδότηση RBAC</value>

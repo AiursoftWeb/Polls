@@ -73,7 +73,7 @@
     <value>खाता हटाएं</value>
   </data>
   <data name="Delete Poll" xml:space="preserve">
-    <value>पolls को हटाएं</value>
+    <value>पोल हटाएं</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
     <value>रोल हटाएं</value>
@@ -109,7 +109,7 @@
     <value>विशेषताएँ</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>सार्वभौम सेटिंग्स</value>
+    <value>ग्लोबल सेटिंग्स</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>होम</value>
@@ -121,7 +121,7 @@
     <value>जानकारी</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>आ interनल सर्वर त्रुटि</value>
+    <value>आंतरिक सर्वर त्रुटि</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>लॉकआउट</value>
@@ -160,16 +160,16 @@
     <value>मतदान विवरण</value>
   </data>
   <data name="Poll Message" xml:space="preserve">
-    <value>पOLL संदेश</value>
+    <value>पोल संदेश</value>
   </data>
   <data name="Poll Results" xml:space="preserve">
-    <value>पolls परिणाम</value>
+    <value>पोल परिणाम</value>
   </data>
   <data name="Polls Dashboard" xml:space="preserve">
     <value>मतदान डैशबोर्ड</value>
   </data>
   <data name="Polls Management" xml:space="preserve">
-    <value>पOLLs प्रबंधन</value>
+    <value>पोल प्रबंधन</value>
   </data>
   <data name="Profile" xml:space="preserve">
     <value>प्रोफ़ाइल</value>

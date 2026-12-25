@@ -169,7 +169,7 @@
     <value>{0} 個角色</value>
   </data>
   <data name="{0} user" xml:space="preserve">
-    <value>{0} 位用户</value>
+    <value>{0} 位用戶</value>
   </data>
   <data name="{0} users" xml:space="preserve">
     <value>{0} 位使用者</value>

@@ -45,6 +45,9 @@
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>Αναθέστε το εξεταστικό άμεσα σε υπαλλήλους, ρόλους ή και τα δύο.</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Ανατεθειμένο</value>
+  </data>
   <data name="Assignments" xml:space="preserve">
     <value>Αναθέσεις</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Create exam" xml:space="preserve">
     <value>Δημιουργία εξετάσης</value>
   </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Μόνο ο δημιουργός</value>
+  </data>
   <data name="Deadline" xml:space="preserve">
     <value>Προθεσμία</value>
   </data>
@@ -114,11 +120,17 @@
   <data name="On-call license assessment" xml:space="preserve">
     <value>Αξιολόγηση άδειας κατόχου καθεστώτος on-call</value>
   </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Συμμετέχοντες</value>
+  </data>
   <data name="Pass message" xml:space="preserve">
     <value>Μήνυμα επιτυχίας</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Βαθμός αποδοχής</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>Δημόσιο</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
     <value>Ερωτήσεις ανά προσπάθεια</value>
@@ -129,11 +141,17 @@
   <data name="Randomize sampled question order." xml:space="preserve">
     <value>Τυχαία διαταξία των ερωτήσεων του δείγματος.</value>
   </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Μόνο εγγεγραμμένοι</value>
+  </data>
   <data name="Result Visibility" xml:space="preserve">
     <value>Ορατότητα Αποτελεσμάτων</value>
   </data>
   <data name="Results and feedback" xml:space="preserve">
     <value>Αποτελέσματα και ανατροφοδότηση</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Βάσει ρόλων</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>Ρόλοι</value>
@@ -169,22 +187,4 @@
     <value>λεπ</value>
   </data>
 
-  <data name="Public" xml:space="preserve">
-    <value>Δημόσιο</value>
-  </data>
-  <data name="Registered users only" xml:space="preserve">
-    <value>Μόνο εγγεγραμμένοι</value>
-  </data>
-  <data name="Role-based" xml:space="preserve">
-    <value>Βάσει ρόλων</value>
-  </data>
-  <data name="Assigned" xml:space="preserve">
-    <value>Ανατεθειμένο</value>
-  </data>
-  <data name="Creator only" xml:space="preserve">
-    <value>Μόνο ο δημιουργός</value>
-  </data>
-  <data name="Participants" xml:space="preserve">
-    <value>Συμμετέχοντες</value>
-  </data>
 </root>

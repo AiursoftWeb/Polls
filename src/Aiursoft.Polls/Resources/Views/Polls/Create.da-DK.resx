@@ -45,6 +45,9 @@
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>Tildel eksamen direkte til ansatte, roller eller begge dele.</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Tildelt</value>
+  </data>
   <data name="Assignments" xml:space="preserve">
     <value>Tildelinger</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Create exam" xml:space="preserve">
     <value>Opret eksamen</value>
   </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Kun skaber</value>
+  </data>
   <data name="Deadline" xml:space="preserve">
     <value>Frist</value>
   </data>
@@ -114,11 +120,17 @@
   <data name="On-call license assessment" xml:space="preserve">
     <value>Vagtlicensvurdering</value>
   </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Deltagere</value>
+  </data>
   <data name="Pass message" xml:space="preserve">
     <value>Beståelsesbesked</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Beståelsespoint</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>Offentlig</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
     <value>Spørgsmål per forsøg</value>
@@ -129,11 +141,17 @@
   <data name="Randomize sampled question order." xml:space="preserve">
     <value>Tilfældiggør rækkefølgen på de udvalgte spørgsmål.</value>
   </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Kun registrerede brugere</value>
+  </data>
   <data name="Result Visibility" xml:space="preserve">
     <value>Resultatsynlighed</value>
   </data>
   <data name="Results and feedback" xml:space="preserve">
     <value>Resultater og feedback</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Rollebaseret</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>Rolle</value>

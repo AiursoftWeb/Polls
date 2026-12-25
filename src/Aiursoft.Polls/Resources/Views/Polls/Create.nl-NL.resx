@@ -45,6 +45,9 @@
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>Wijs de examen rechtstreeks toe aan medewerkers, rollen of beide.</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>Toegewezen</value>
+  </data>
   <data name="Assignments" xml:space="preserve">
     <value>Toewijzingen</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Create exam" xml:space="preserve">
     <value>Examen maken</value>
   </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>Alleen voor maker</value>
+  </data>
   <data name="Deadline" xml:space="preserve">
     <value>Deadline</value>
   </data>
@@ -114,11 +120,17 @@
   <data name="On-call license assessment" xml:space="preserve">
     <value>On-call licentie-evaluatie</value>
   </data>
+  <data name="Participants" xml:space="preserve">
+    <value>Deelnemers</value>
+  </data>
   <data name="Pass message" xml:space="preserve">
     <value>Bericht bij slagen</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>Slagingsgrens</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>Openbaar</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
     <value>Vragen per poging</value>
@@ -129,11 +141,17 @@
   <data name="Randomize sampled question order." xml:space="preserve">
     <value>Willekeurig de volgorde van de getrokken vragen shuffelen.</value>
   </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>Alleen geregistreerde gebruikers</value>
+  </data>
   <data name="Result Visibility" xml:space="preserve">
     <value>Resultatzichtbaarheid</value>
   </data>
   <data name="Results and feedback" xml:space="preserve">
     <value>Resultaten en feedback</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>Op basis van rollen</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>Rollen</value>

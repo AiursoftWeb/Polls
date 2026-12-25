@@ -45,6 +45,9 @@
   <data name="Assign the exam directly to employees, roles, or both." xml:space="preserve">
     <value>أسند الاختبار مباشرة إلى الموظفين أو الأدوار أو كلاهما.</value>
   </data>
+  <data name="Assigned" xml:space="preserve">
+    <value>مُعيّن</value>
+  </data>
   <data name="Assignments" xml:space="preserve">
     <value>التكليفات</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Create exam" xml:space="preserve">
     <value>إنشاء اختبار</value>
   </data>
+  <data name="Creator only" xml:space="preserve">
+    <value>المنشئ فقط</value>
+  </data>
   <data name="Deadline" xml:space="preserve">
     <value>الموعد النهائي</value>
   </data>
@@ -114,11 +120,17 @@
   <data name="On-call license assessment" xml:space="preserve">
     <value>تقييم ترخيص المناوبة</value>
   </data>
+  <data name="Participants" xml:space="preserve">
+    <value>المشاركون</value>
+  </data>
   <data name="Pass message" xml:space="preserve">
     <value>رسالة النجاح</value>
   </data>
   <data name="Passing score" xml:space="preserve">
     <value>الدرجة النهائية للنجاح</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>عام</value>
   </data>
   <data name="Questions per attempt" xml:space="preserve">
     <value>عدد الأسئلة لكل محاولة</value>
@@ -129,11 +141,17 @@
   <data name="Randomize sampled question order." xml:space="preserve">
     <value>ترتيب الأسئلة المختارة عشوائيًا.</value>
   </data>
+  <data name="Registered users only" xml:space="preserve">
+    <value>المسجلون فقط</value>
+  </data>
   <data name="Result Visibility" xml:space="preserve">
     <value>رؤية النتائج</value>
   </data>
   <data name="Results and feedback" xml:space="preserve">
     <value>النتائج والتغذية الراجعة</value>
+  </data>
+  <data name="Role-based" xml:space="preserve">
+    <value>حسب الدور</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>الأدوار</value>
@@ -169,22 +187,4 @@
     <value>دقيقة</value>
   </data>
 
-  <data name="Public" xml:space="preserve">
-    <value>عام</value>
-  </data>
-  <data name="Registered users only" xml:space="preserve">
-    <value>المسجلون فقط</value>
-  </data>
-  <data name="Role-based" xml:space="preserve">
-    <value>حسب الدور</value>
-  </data>
-  <data name="Assigned" xml:space="preserve">
-    <value>مُعيّن</value>
-  </data>
-  <data name="Creator only" xml:space="preserve">
-    <value>المنشئ فقط</value>
-  </data>
-  <data name="Participants" xml:space="preserve">
-    <value>المشاركون</value>
-  </data>
 </root>

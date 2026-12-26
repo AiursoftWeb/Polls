@@ -418,7 +418,7 @@
     <value>你的最新得分</value>
   </data>
   <data name="min" xml:space="preserve">
-    <value>最小</value>
+    <value>分钟</value>
   </data>
   <data name="questions in this exam" xml:space="preserve">
     <value>本场考试中的题目</value>

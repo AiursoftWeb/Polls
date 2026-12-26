@@ -154,7 +154,7 @@
     <value>輸入 0 以包含所有問題。</value>
   </data>
   <data name="Who can take this exam" xml:space="preserve">
-    <value>邊個可以參加呢場考試</value>
+    <value>誰可以參加此考試</value>
   </data>
   <data name="min" xml:space="preserve">
     <value>分鐘</value>

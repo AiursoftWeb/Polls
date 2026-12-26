@@ -34,13 +34,13 @@
     <value>此考試目前未生效。</value>
   </data>
   <data name="This poll has ended." xml:space="preserve">
-    <value>呢個投票已經結束。</value>
+    <value>此投票已結束。</value>
   </data>
   <data name="This poll is not active." xml:space="preserve">
     <value>此投票目前未生效。</value>
   </data>
   <data name="This poll is not yet open." xml:space="preserve">
-    <value>呢個投票尚未開放。</value>
+    <value>此投票尚未開放。</value>
   </data>
   <data name="View Results" xml:space="preserve">
     <value>查看結果</value>

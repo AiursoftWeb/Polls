@@ -226,7 +226,7 @@
     <value>Người dùng</value>
   </data>
   <data name="Voter Status" xml:space="preserve">
-    <value>Tình Trạng Cử Tri</value>
+    <value>Trạng thái người bình chọn</value>
   </data>
 
 </root>

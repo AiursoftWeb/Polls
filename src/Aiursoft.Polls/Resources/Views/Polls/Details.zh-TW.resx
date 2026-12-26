@@ -424,7 +424,7 @@
     <value>您的最新分數</value>
   </data>
   <data name="min" xml:space="preserve">
-    <value>min</value>
+    <value>分鐘</value>
   </data>
   <data name="questions in this exam" xml:space="preserve">
     <value>本次考試的題目</value>

@@ -331,7 +331,7 @@
     <value>معبأ في حاويات للنشر</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>مُحَوَّل إلى دوكير لDeployment سهل</value>
+    <value>مُعبّأ في حاويات Docker لنشر سهل</value>
   </data>
   <data name="Download all submissions in standard formats for offline analysis in Excel or other tools." xml:space="preserve">
     <value>تحميل جميع الإجابات بصيغ قياسية للتحليل غير المتصل في إكسل أو أدوات أخرى.</value>

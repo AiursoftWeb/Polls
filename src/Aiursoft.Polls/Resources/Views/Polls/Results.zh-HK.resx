@@ -37,13 +37,13 @@
     <value>匯出 CSV</value>
   </data>
   <data name="Export Pending" xml:space="preserve">
-    <value>匯出待定</value>
+    <value>匯出尚未投票者</value>
   </data>
   <data name="No data to display" xml:space="preserve">
     <value>無資料可供顯示</value>
   </data>
   <data name="Pending Voters" xml:space="preserve">
-    <value>待處理選民</value>
+    <value>尚未投票者</value>
   </data>
   <data name="Responses:" xml:space="preserve">
     <value>回覆：</value>

@@ -130,7 +130,7 @@
     <value>Αυτόματη συγχρονισμός ρόλων</value>
   </data>
   <data name="Automatic Sync" xml:space="preserve">
-    <value>Αυτόματη Συγχρονισμός</value>
+    <value>Αυτόματος Συγχρονισμός</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Αυτόματη Διαχείριση Ζώνης Ώρας</value>
@@ -649,7 +649,7 @@
     <value>Εργαλεία Μουσικής</value>
   </data>
   <data name="Native" xml:space="preserve">
-    <value>Φυτά</value>
+    <value>Εγγενής</value>
   </data>
   <data name="Needs CASL or similar" xml:space="preserve">
     <value>Απαιτείται το CASL ή παρόμοιο</value>

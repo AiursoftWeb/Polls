@@ -112,7 +112,7 @@
     <value>您的身份、IP 位址及瀏覽器指紋將不會被記錄。您的投票完全保密。</value>
   </data>
   <data name="answered" xml:space="preserve">
-    <value>answered</value>
+    <value>已作答</value>
   </data>
   <data name="minutes" xml:space="preserve">
     <value>分鐘</value>

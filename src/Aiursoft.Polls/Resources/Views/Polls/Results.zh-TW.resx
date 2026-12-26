@@ -43,7 +43,7 @@
     <value>無資料可顯示</value>
   </data>
   <data name="Pending Voters" xml:space="preserve">
-    <value>待處理選民</value>
+    <value>尚未投票者</value>
   </data>
   <data name="Responses:" xml:space="preserve">
     <value>回覆：</value>

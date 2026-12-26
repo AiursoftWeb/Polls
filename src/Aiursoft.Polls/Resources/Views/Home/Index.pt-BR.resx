@@ -127,7 +127,7 @@
     <value>Injeção Automática de Dependência</value>
   </data>
   <data name="Automatic Role Sync" xml:space="preserve">
-    <value>Sincronização Automática de Papéis</value>
+    <value>Sincronização Automática de Funções</value>
   </data>
   <data name="Automatic Sync" xml:space="preserve">
     <value>Sincronização Automática</value>
@@ -823,7 +823,7 @@
     <value>Design Responsivo</value>
   </data>
   <data name="Restict participation based on your organization&apos;s hierarchy and roles." xml:space="preserve">
-    <value>Restritir a participação com base na hierarquia e nos papéis da sua organização.</value>
+    <value>Restrinja a participação com base na hierarquia e nas funções da sua organização.</value>
   </data>
   <data name="Result Visibility Control" xml:space="preserve">
     <value>Controle de Visibilidade dos Resultados</value>

@@ -718,7 +718,7 @@
     <value>Sau khi người dùng gửi phản hồi, câu trả lời sẽ bị khóa để đảm bảo tính toàn vẹn của dữ liệu và ngăn chặn việc bỏ phiếu nhiều lần.</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Một Click Bắt Đầu</value>
+    <value>Bắt đầu chỉ với một cú nhấp</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
@@ -847,7 +847,7 @@
     <value>Quyền truy cập dựa trên vai trò</value>
   </data>
   <data name="Role-Based Voting" xml:space="preserve">
-    <value>B bỏ phiếu theo vai trò</value>
+    <value>Bỏ phiếu theo vai trò</value>
   </data>
   <data name="Roles are automatically synchronized from your identity provider." xml:space="preserve">
     <value>Vai trò được đồng bộ tự động từ nhà cung cấp danh tính của bạn.</value>

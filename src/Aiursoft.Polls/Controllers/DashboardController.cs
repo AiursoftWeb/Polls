@@ -45,11 +45,16 @@ public class DashboardController(
             .ToListAsync();
 
         // Remove those already submitted by user
-        var submittedPollIds = await context.Submissions
+        var completedSubmissions = await context.Submissions
             .Where(s => s.UserId == user.Id && s.Status != AttemptStatus.InProgress)
-            .Select(s => s.PollId)
-            .Distinct()
+            .Select(s => new { s.PollId, s.Id, s.SubmitTime })
             .ToListAsync();
+        var latestAttemptIds = completedSubmissions
+            .GroupBy(s => s.PollId)
+            .ToDictionary(
+                g => g.Key,
+                g => g.OrderByDescending(x => x.SubmitTime).ThenByDescending(x => x.Id).First().Id);
+        var submittedPollIds = latestAttemptIds.Keys.ToList();
 
         var todoPolls = allActivePolls
             .Where(p => !submittedPollIds.Contains(p.Id))
@@ -74,7 +79,8 @@ public class DashboardController(
         return this.StackView(new IndexViewModel
         {
             ToDoPolls = todoPolls,
-            HistoryPolls = historyPolls
+            HistoryPolls = historyPolls,
+            LatestAttemptIds = latestAttemptIds
         });
     }
 }

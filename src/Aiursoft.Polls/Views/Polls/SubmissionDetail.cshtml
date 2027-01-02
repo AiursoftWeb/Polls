@@ -43,6 +43,10 @@
     @foreach (var question in Model.Questions)
     {
         var userAnswers = Model.Submission?.Answers?.Where(a => a.QuestionId == question.Id).ToList() ?? [];
+        var selectedOptionIds = Model.Submission?.AttemptSelections?
+            .Where(sel => sel.AttemptQuestion?.SourceQuestionId == question.Id && sel.AttemptOption != null)
+            .Select(sel => sel.AttemptOption!.SourceOptionId)
+            .ToHashSet() ?? [];
         <div class="card mb-3">
             <div class="card-body">
                 <h5 class="card-title">@question.Title</h5>
@@ -51,7 +55,7 @@
                     @foreach (var option in (question.Options ?? []).OrderBy(o => o.DisplayOrder))
                     {
                         var answer = userAnswers.FirstOrDefault(a => a.OptionId == option.Id);
-                        var isSelected = answer != null;
+                        var isSelected = answer != null || selectedOptionIds.Contains(option.Id);
                         
                         <div class="list-group-item @(isSelected ? "list-group-item-info" : "") d-flex justify-content-between align-items-center">
                             <div>

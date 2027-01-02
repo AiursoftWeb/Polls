@@ -214,7 +214,7 @@
                                                                         </li>
                                                                         <li><hr class="dropdown-divider" /></li>
                                                                         <li>
-                                                                            <form asp-action="DeleteQuestion" method="post" onsubmit="return confirmAction(event, '@Localizer["Are you sure you want to delete this question?"]')">
+                                                                            <form asp-action="DeleteQuestion" method="post" data-confirm="@Localizer["Are you sure you want to delete this question?"]" onsubmit="return confirmAction(event)">
                                                                                 <input type="hidden" name="id" value="@question.Id" />
                                                                                 <button type="submit" class="dropdown-item text-danger"><i class="align-middle me-2" data-lucide="trash-2"></i>@Localizer["Delete"]</button>
                                                                             </form>
@@ -411,12 +411,12 @@
                                 {
                                     <div class="exam-danger-action">
                                         <div><strong>@Localizer["Terminate exam"]</strong><small>@Localizer["Stop new attempts while keeping the exam and its results."]</small></div>
-                                        <form asp-action="Terminate" method="post" onsubmit="return confirmAction(event, '@Localizer["Are you sure you want to terminate this poll?"]')"><input type="hidden" name="id" value="@Model.Poll.Id" /><button type="submit" class="btn btn-outline-danger btn-sm">@Localizer["Terminate"]</button></form>
+                                        <form asp-action="Terminate" method="post" data-confirm="@Localizer["Are you sure you want to terminate this poll?"]" onsubmit="return confirmAction(event)"><input type="hidden" name="id" value="@Model.Poll.Id" /><button type="submit" class="btn btn-outline-danger btn-sm">@Localizer["Terminate"]</button></form>
                                     </div>
                                 }
                                 <div class="exam-danger-action">
                                     <div><strong>@Localizer["Delete exam"]</strong><small>@Localizer["Hide the exam from normal views. This is a soft delete."]</small></div>
-                                    <form asp-action="Invalidate" method="post" onsubmit="return confirmAction(event, '@Localizer["Are you sure you want to delete this poll? This is a soft delete."]')"><input type="hidden" name="id" value="@Model.Poll.Id" /><button type="submit" class="btn btn-outline-danger btn-sm">@Localizer["Delete"]</button></form>
+                                    <form asp-action="Invalidate" method="post" data-confirm="@Localizer["Are you sure you want to delete this poll? This is a soft delete."]" onsubmit="return confirmAction(event)"><input type="hidden" name="id" value="@Model.Poll.Id" /><button type="submit" class="btn btn-outline-danger btn-sm">@Localizer["Delete"]</button></form>
                                 </div>
                             </div>
                         </details>
@@ -445,25 +445,33 @@
 
 @await Html.PartialAsync("_ParticipantLinkFeedback")
 
+<div id="confirm-dialog-i18n"
+     class="d-none"
+     data-title="@Localizer["Confirm Action"]"
+     data-confirm-text="@Localizer["Yes"]"
+     data-cancel-text="@Localizer["Cancel"]"></div>
+
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section scripts {
     <script src="~/node_modules/sweetalert2/dist/sweetalert2.all.min.js"></script>
     <script src="~/scripts/participant-link.js" asp-append-version="true" defer></script>
     <script>
-        function confirmAction(event, message) {
+        function confirmAction(event) {
+            const form = event.currentTarget;
+            const message = form.dataset.confirm || '';
             if (typeof window.Swal === 'undefined') {
                 return window.confirm(message);
             }
             event.preventDefault();
-            const form = event.currentTarget;
+            const i18n = document.getElementById('confirm-dialog-i18n')?.dataset || {};
             window.Swal.fire({
-                title: '@Localizer["Confirm Action"]',
+                title: i18n.title || '',
                 text: message,
                 icon: 'warning',
                 showCancelButton: true,
                 confirmButtonColor: '#d33',
-                confirmButtonText: '@Localizer["Yes"]',
-                cancelButtonText: '@Localizer["Cancel"]'
+                confirmButtonText: i18n.confirmText || '',
+                cancelButtonText: i18n.cancelText || ''
             }).then(result => { if (result.isConfirmed) form.submit(); });
             return false;
         }

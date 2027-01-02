@@ -1319,16 +1319,39 @@ public class PollsController(
             });
         }
 
-        // Build result data
-        var totalSubmissions = await context.Submissions.CountAsync(s => s.PollId == poll.Id);
-        var allAnswers = await context.Answers
+        // Build result data from both finalized exam attempts and legacy answers
+        var totalSubmissions = await context.Submissions
+            .CountAsync(s => s.PollId == poll.Id && (s.Status != AttemptStatus.InProgress || s.Answers!.Any()));
+        var attemptSelections = await context.AttemptSelections
+            .Include(s => s.AttemptQuestion)
+            .Include(s => s.AttemptOption)
+            .Where(s => s.Submission!.PollId == poll.Id && s.Submission.Status != AttemptStatus.InProgress)
+            .ToListAsync();
+        var attemptSubmissionIds = attemptSelections.Select(s => s.SubmissionId).ToHashSet();
+        var legacyAnswers = await context.Answers
             .Where(a => a.Submission!.PollId == poll.Id)
             .ToListAsync();
+
+        var normalizedAnswers = attemptSelections
+            .Where(s => s.AttemptQuestion != null && s.AttemptOption != null)
+            .Select(s => (
+                s.SubmissionId,
+                QuestionId: s.AttemptQuestion!.SourceQuestionId,
+                OptionId: (int?)s.AttemptOption!.SourceOptionId,
+                CustomText: (string?)null))
+            .Concat(legacyAnswers
+                .Where(a => !attemptSubmissionIds.Contains(a.SubmissionId))
+                .Select(a => (
+                    a.SubmissionId,
+                    a.QuestionId,
+                    a.OptionId,
+                    a.CustomText)))
+            .ToList();
 
         var questionResults = new List<QuestionResultViewModel>();
         foreach (var question in poll.Questions ?? [])
         {
-            var qAnswers = allAnswers.Where(a => a.QuestionId == question.Id).ToList();
+            var qAnswers = normalizedAnswers.Where(a => a.QuestionId == question.Id).ToList();
             var qResult = new QuestionResultViewModel
             {
                 Question = question,
@@ -1337,20 +1360,20 @@ public class PollsController(
 
             foreach (var option in question.Options ?? [])
             {
-                    var optAnswers = qAnswers.Where(a => a.OptionId == option.Id).ToList();
-                    qResult.OptionResults.Add(new OptionResultViewModel
-                    {
-                        Option = option,
-                        Count = optAnswers.Count,
-                        Percentage = qResult.TotalAnswers > 0
-                            ? Math.Round(optAnswers.Count * 100.0 / qResult.TotalAnswers, 1)
-                            : 0,
-                        CustomTexts = optAnswers
-                            .Where(a => !string.IsNullOrWhiteSpace(a.CustomText))
-                            .Select(a => a.CustomText!)
-                            .ToList()
-                    });
-                }
+                var optAnswers = qAnswers.Where(a => a.OptionId == option.Id).ToList();
+                qResult.OptionResults.Add(new OptionResultViewModel
+                {
+                    Option = option,
+                    Count = optAnswers.Count,
+                    Percentage = qResult.TotalAnswers > 0
+                        ? Math.Round(optAnswers.Count * 100.0 / qResult.TotalAnswers, 1)
+                        : 0,
+                    CustomTexts = optAnswers
+                        .Where(a => !string.IsNullOrWhiteSpace(a.CustomText))
+                        .Select(a => a.CustomText!)
+                        .ToList()
+                });
+            }
 
             questionResults.Add(qResult);
         }
@@ -1393,8 +1416,12 @@ public class PollsController(
         var submissions = await context.Submissions
             .Include(s => s.Answers!)
             .ThenInclude(a => a.Option)
+            .Include(s => s.AttemptSelections!)
+            .ThenInclude(sel => sel.AttemptQuestion)
+            .Include(s => s.AttemptSelections!)
+            .ThenInclude(sel => sel.AttemptOption)
             .Include(s => s.User)
-            .Where(s => s.PollId == id)
+            .Where(s => s.PollId == id && (s.Status != AttemptStatus.InProgress || s.Answers!.Any()))
             .OrderBy(s => s.SubmitTime)
             .ToListAsync();
 
@@ -1431,17 +1458,29 @@ public class PollsController(
 
             foreach (var q in questions)
             {
-                var answers = submission.Answers?.Where(a => a.QuestionId == q.Id).ToList() ?? [];
-                
-                var parts = answers.Select(a =>
+                var attemptSelectionsForQuestion = submission.AttemptSelections?
+                    .Where(sel => sel.AttemptQuestion?.SourceQuestionId == q.Id)
+                    .ToList() ?? [];
+                IEnumerable<string> parts;
+                if (attemptSelectionsForQuestion.Count > 0)
+                {
+                    parts = attemptSelectionsForQuestion
+                        .OrderBy(sel => sel.AttemptOption?.DisplayOrder ?? int.MaxValue)
+                        .Select(sel => sel.AttemptOption?.Content ?? "");
+                }
+                else
+                {
+                    var answers = submission.Answers?.Where(a => a.QuestionId == q.Id).ToList() ?? [];
+                    parts = answers.Select(a =>
                     {
                         var content = a.Option?.Content ?? "";
                         if (!string.IsNullOrWhiteSpace(a.CustomText))
                             content += $" ({a.CustomText})";
                         return content;
                     });
-                    row.Add($"\"{string.Join("; ", parts).Replace("\"", "\"\"")}\"");
-                
+                }
+
+                row.Add($"\"{string.Join("; ", parts).Replace("\"", "\"\"")}\"");
             }
 
             sb.AppendLine(string.Join(",", row));
@@ -1498,6 +1537,10 @@ public class PollsController(
             .Include(s => s.User)
             .Include(s => s.Answers!)
             .ThenInclude(a => a.Option)
+            .Include(s => s.AttemptSelections!)
+            .ThenInclude(sel => sel.AttemptQuestion)
+            .Include(s => s.AttemptSelections!)
+            .ThenInclude(sel => sel.AttemptOption)
             .SingleOrDefaultAsync(s => s.Id == id);
 
         if (submission == null) return NotFound();

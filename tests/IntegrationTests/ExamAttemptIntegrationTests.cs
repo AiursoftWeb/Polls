@@ -135,4 +135,78 @@ public class ExamAttemptIntegrationTests : TestBase
         await finalizer.ExecuteAsync();
         Assert.AreEqual(AttemptStatus.Expired, (await service.GetAttemptAsync(expired.Id))!.Status);
     }
+
+    [TestMethod]
+    public async Task ResultsExportCsvSubmissionDetailAndDashboardReflectFinalizedAttemptSelections()
+    {
+        await LoginAsAdmin();
+        using var scope = Server!.Services.CreateScope();
+        var context = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var userManager = scope.ServiceProvider.GetRequiredService<UserManager<User>>();
+        var service = scope.ServiceProvider.GetRequiredService<ExamAttemptService>();
+        var admin = await userManager.FindByEmailAsync("admin@default.com");
+        Assert.IsNotNull(admin);
+
+        var poll = new Poll
+        {
+            Title = "Attempt Results Aggregation Exam",
+            CreatedById = admin.Id,
+            State = PollState.Published,
+            AccessType = AccessType.RegisteredOnly,
+            Visibility = ResultVisibility.CreatorOnly,
+            Deadline = DateTime.UtcNow.AddDays(1),
+            QuestionsPerAttempt = 1,
+            ShuffleQuestions = false,
+            ShuffleOptions = false,
+            DurationMinutes = 30
+        };
+        context.Polls.Add(poll);
+        context.Questions.Add(new Question
+        {
+            Poll = poll,
+            PollId = poll.Id,
+            Title = "Preferred Language",
+            Type = QuestionType.SingleChoice,
+            Order = 1,
+            Options =
+            [
+                new Option { Content = "CSharpChoice", IsCorrect = true, DisplayOrder = 1 },
+                new Option { Content = "RustChoice", IsCorrect = false, DisplayOrder = 2 }
+            ]
+        });
+        await context.SaveChangesAsync();
+
+        var attempt = await service.StartAttemptAsync(poll, admin, "127.0.0.1", null);
+        var attemptQuestion = attempt.AttemptQuestions!.Single();
+        var csharpOption = attemptQuestion.Options!.Single(o => o.Content == "CSharpChoice");
+        await service.SaveSelectionsAsync(attempt, attemptQuestion.Id, [csharpOption.Id]);
+        await service.FinalizeAsync(attempt);
+
+        // 1. Results page must aggregate AttemptSelections (100% on CSharpChoice, 0% on RustChoice)
+        var resultsResponse = await Http.GetAsync($"/Polls/Results/{poll.Id}");
+        resultsResponse.EnsureSuccessStatusCode();
+        var resultsHtml = await resultsResponse.Content.ReadAsStringAsync();
+        Assert.Contains("CSharpChoice", resultsHtml);
+        Assert.Contains("100%", resultsHtml);
+
+        // 2. ExportCsv must populate the selected option content rather than blank columns
+        var csvResponse = await Http.GetAsync($"/Polls/ExportCsv/{poll.Id}");
+        csvResponse.EnsureSuccessStatusCode();
+        var csv = await csvResponse.Content.ReadAsStringAsync();
+        Assert.Contains("Preferred Language", csv);
+        Assert.Contains("\"CSharpChoice\"", csv);
+
+        // 3. SubmissionDetail must mark the chosen attempt option as Selected
+        var detailResponse = await Http.GetAsync($"/Polls/SubmissionDetail/{attempt.Id}");
+        detailResponse.EnsureSuccessStatusCode();
+        var detailHtml = await detailResponse.Content.ReadAsStringAsync();
+        Assert.Contains("CSharpChoice", detailHtml);
+        Assert.Contains("Selected", detailHtml);
+
+        // 4. Dashboard My Voting History must link directly to AttemptResult/{attempt.Id}
+        var dashboardResponse = await Http.GetAsync("/Dashboard");
+        dashboardResponse.EnsureSuccessStatusCode();
+        var dashboardHtml = await dashboardResponse.Content.ReadAsStringAsync();
+        Assert.Contains($"/Polls/AttemptResult/{attempt.Id}", dashboardHtml);
+    }
 }

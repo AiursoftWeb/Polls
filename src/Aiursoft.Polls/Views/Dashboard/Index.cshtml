@@ -54,10 +54,20 @@
                 {
                     @foreach (var poll in Model.HistoryPolls)
                     {
-                        <a asp-controller="Polls" asp-action="Results" asp-route-id="@poll.Id" class="list-group-item list-group-item-action p-3">
-                            <div class="fw-bold text-dark">@poll.Title</div>
-                            <small class="text-muted">@Localizer["Completed"]</small>
-                        </a>
+                        if (Model.LatestAttemptIds.TryGetValue(poll.Id, out var latestAttemptId))
+                        {
+                            <a asp-controller="Polls" asp-action="AttemptResult" asp-route-id="@latestAttemptId" class="list-group-item list-group-item-action p-3">
+                                <div class="fw-bold text-dark">@poll.Title</div>
+                                <small class="text-muted">@Localizer["Completed"]</small>
+                            </a>
+                        }
+                        else
+                        {
+                            <a asp-controller="Polls" asp-action="Results" asp-route-id="@poll.Id" class="list-group-item list-group-item-action p-3">
+                                <div class="fw-bold text-dark">@poll.Title</div>
+                                <small class="text-muted">@Localizer["Completed"]</small>
+                            </a>
+                        }
                     }
                 }
                 else
